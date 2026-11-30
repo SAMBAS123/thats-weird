@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T21:43:41Z",
+  "as_of": "2026-11-30T03:24:07Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 39,
+    "hits_7d": 25,
     "latest": [
       {
         "title": "Survivors of sexual abuse told lawmakers about their experiences on Roblox",
@@ -113,16 +113,16 @@
         "published": "2026-11-24T21:22:36Z"
       },
       {
+        "title": "New Hampshire AG sues popular gaming platform over child 'safety deficiencies'",
+        "outlet": "WMUR",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14cEowQ3lsUFBMNXg0N1hZR3BJTm1ZOTJ4TGpNTVI1X0NoamFLbUhCMXhEYlF3MjMzRUNlcy0yVU9TUzFHdkhxWHpWYlRCczZvaXFrQ3pwaWM5UXZibGpoSGlHVUdBN2JJQTVxRWh0dlVBcWM?oc=5",
+        "published": "2026-11-24T23:12:00Z"
+      },
+      {
         "title": "Roblox Age Verification: FTC, 2 States Weigh Claims",
         "outlet": "shattered.io",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2RkbFE5OHI2ek11clhDVUdMR1pXWEVCOVlMb1BEdWMwUlMwTnN1VDNVRnVGdzdqZFM1Qy13WnhsTU80XzVZeDBBOTV5bGxkb0Z6ejNVUjdFaWxtRlpndUt6N29oQXk0STBtX0ZtUnFpQ0pzVW9RWmxkZGpUMUhIVDFQemxZMGc?oc=5",
         "published": "2026-11-23T16:58:08Z"
-      },
-      {
-        "title": "Indiana mom's Roblox lawsuit alleges child exploitation",
-        "outlet": "WTHR",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX2JncldfYzhKRlBTN2VwbWFSbFVENjkwVWwwWVoxT0pXWG83NWZKSTFLSDNhVS1ZZFRPd2JkazNlY0xmMVdjUkY2S1VHQllqRzNzaGx3RjNIZkI3LVphcVhnVTN4QzNadmtVdng2T2IxeUFlVGd6WjBZUlV2SUgzTTE0NzJjVjNMLWpyUTUyS25GNHN2MGgtdnNGMkFOdjhldnYyQWZkZkFCa3ljTUlSRVZmVFRJejdwcHI4dHF2WEZWbldvczRSSlJCOEk0QQ?oc=5",
-        "published": "2026-11-24T22:07:00Z"
       }
     ]
   },
