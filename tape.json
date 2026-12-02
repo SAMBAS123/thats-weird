@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T06:48:57Z",
+  "as_of": "2026-12-02T04:23:19Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 25,
+    "hits_7d": 27,
     "latest": [
       {
         "title": "Survivors of sexual abuse told lawmakers about their experiences on Roblox",
@@ -83,22 +83,22 @@
         "published": "2026-11-27T21:47:52Z"
       },
       {
-        "title": "Federal lawsuit alleges predator used Roblox to groom, threaten two Indiana children",
-        "outlet": "WTHR",
-        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQRVBOZmdrdDNGaEstQVlrOWVNYzRKb1ZmZ0lRT0JoYWFpbGRNT0RSaEU0ZkR4X3Z1dTZfWHBvbmlvdzc4dVVfSS1xcTVKd0Fwb0RRaXVzV091cXFvUVZYdmlwZkZPUEtsNTB3Znp1U1VNQzU4QUI3dDEyRWctUXB4ZHFUZXBvZ2tMYnN4b3l3ZnctSTg4Z1d6eHNZOGcxRDNVVThSQXByXzN0Q3N2ZjVERWlnVFNJNS1HLWkwb0JwMWkzS0ZmWWlDUDZkOWlGSllYTTR2alBUaVVRTjBza0RGM2xyaXhnbnFydmFDVkEySFhCNWNDcnAyYWNTRHpxZmJJY2Jfb2VkZkJVcnhXemZPMmI1Rm9ENUw3NUxOV0c1SDJxSnJNaGk5cnRR?oc=5",
-        "published": "2026-11-24T16:58:00Z"
-      },
-      {
         "title": "Senators Push to End Forced Arbitration for Roblox Abuse Victims",
         "outlet": "Legis1",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03akdYYkFDZzFtdkhITmFYa0xlZG8zY1pBSGhzYURwNVlRMVBRMzVxNFZ0c0pTaWdOd092VDJvREtoYnNvZjd4ckRmSDFaQ3BSdnhPRVV6eHR5Mkh1T0VCNDhqR2hRenR4aGk4c0xHNGg?oc=5",
         "published": "2026-11-25T15:26:59Z"
       },
       {
-        "title": "Roblox accused of exposing kids to sexual predators in N.H. lawsuit",
-        "outlet": "MassLive",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY3RkdV90c1BpTUJyeG1pcngzb2MyNnIzS1VQSXR4TUdEZkZ1V3REczRWQm5rRjZCMUZfZ2JkZ0JWLVEtRG5zVS10OFphLVVKZEhHNGs5dkh6NlJPMkNCLVVkTVRzclNXYklGV1RiWFE4dGRtbm8tMW1LTXFxTllFTzl2RDYtSkVHeFJFcUY3enotd3BZUjk4bktaYUMtUzZIYkhfa2pmQzJaVThB0gHAAUFVX3lxTFBLdng1Y29xeWloeHZHS0hHSkl4YmxSRGhYMGVMTWhzR1U0MWlQSU1IaEZNX2NPdDkxUTlrM3BoSE1tTml1NkNBY3ctUFVPS2RJeXhJaHQwNktoRHNJSmVTRUZET0VVRWpKejlnVWJ5R1FfMFlVNWRnVnF4bnlkMWZZN21xLVB4QkJkc0tjNTc4bENJbWFybjZ6MzlkWERncEtCbXhhd214aHNJYl9XZkpSbEgxUzdxRW02aUdSQURlOA?oc=5",
-        "published": "2026-11-24T15:24:00Z"
+        "title": "Roblox lawsuits mount as Florida families allege platform fails to protect children",
+        "outlet": "WKMG",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTFpCYXpuMHpBTWIzZHpmTGFJUzZIY0lpWDBHRXN6Tk9jUzNkbXo5a2tnZkNrSm1ZM0VmMl80LXRwNlo1QTZ0MVd6THRWZGg3LUJla2laOUtCMVVNRHh5bC1nNjNxRnQ4NjBnWUlMcFBoRnhCZlEzeFd2SnRkNDFjczAyRmV2REE1SEtRMmdpRl9ERldxR3BWOEh1VHpMNUYzejlXTGJWUldYUVhHa1hEN2haaXdBb3lCTldZWVdfd3F6eHZUMUUyR3hORjJTSUh5?oc=5",
+        "published": "2026-12-01T21:15:46Z"
+      },
+      {
+        "title": "New Hampshire sues Roblox over alleged child safety failures",
+        "outlet": "Digital Watch Observatory",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKbW9RVmdydXFkcjM2RHRXZWIycDg4Zi1ySWxMZm5oc2pyNjJoaFJVU2NiY3g5VXdrbEZkVXExYlFvVm1feElZZTRwODd3emgybmRCU20yQ2ZoUl9DSDBhcDE2a2dvdHBRTnRSNGZFNUFIZw?oc=5",
+        "published": "2026-11-30T22:01:57Z"
       },
       {
         "title": "Ex-Marine from SoCal gets 6 years in federal prison for grooming Connecticut girl on Roblox",
@@ -107,16 +107,16 @@
         "published": "2026-11-30T21:24:11Z"
       },
       {
+        "title": "Lawsuit accuses Discord of failing to protect Valley teen from sexual predator",
+        "outlet": "ABC30 Fresno",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdC1yUVp4QmxFdnlwNWxpX1lsRXk2QVpGMGktakpuNkEzeGhGR3VRYUhnRmpaaEh2NDN4TjlnOW1ROXE4aklOZEdfYmdFNUFJamh5Yk1rWDNpci1iME9YLXJFNHNSM09yQ050Yl9xR1pCYk9GeEFwUWdCSDRMLXpfdnd0d0tlM0FhOV80ZW9IWExYMDRmR3dzaEgxejJ4a21jQXFGbzVNcnp1TnfSAbABQVVfeXFMUENLNmxVVG5TM3BiUzRhSTRhcUp6MTg3UkpYci1KOFdaQ0tsS0pUQkRxZnYxRU5yMU5jRUJwcEVGeGZrLW9NT1d6TG1JX2kySDNNVzZzTGp1a2pSQ3lnM05tVlkxajE2Z1Y0bzg0anhrblFPSjFfVjNBTFp3aG5CSUxRdV96YzJrZVp3TjdaQkZYRDFqdjU3Mnd1cWJzbnI2cVF6MGVJRHQ5ZGx5UUh2U08?oc=5",
+        "published": "2026-12-01T07:38:09Z"
+      },
+      {
         "title": "Petition · Require Roblox to Verify Ages and Protect Children From Predators - United States",
         "outlet": "Change.org",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT29mblBuMzFEMDRpcVhuVGw5N01ub0xnRlZuQ1JicnFIMkwyNkxEUUwxdnRoTnVSQVpEdWVuWkNrSVJGWnFyX1NCY0NqVFNucVBOTU5kaW9WY0FEQmw2ZFRkcHU4NUV2azBJdmd6d1BVR1VreEhIa0tRM3Myd3RkU294VG9iSVlUTjdsN0pjUC1FdWhs?oc=5",
         "published": "2026-11-26T05:21:20Z"
-      },
-      {
-        "title": "New Hampshire sues Roblox over alleged child safety failures",
-        "outlet": "Digital Watch Observatory",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKbW9RVmdydXFkcjM2RHRXZWIycDg4Zi1ySWxMZm5oc2pyNjJoaFJVU2NiY3g5VXdrbEZkVXExYlFvVm1feElZZTRwODd3emgybmRCU20yQ2ZoUl9DSDBhcDE2a2dvdHBRTnRSNGZFNUFIZw?oc=5",
-        "published": "2026-11-30T22:01:57Z"
       },
       {
         "title": "Santa Clarita Man Sentenced To 6 Years For Grooming Girl He Met On Roblox",
