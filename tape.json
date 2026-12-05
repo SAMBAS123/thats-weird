@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T22:28:50Z",
+  "as_of": "2026-12-05T04:18:10Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,8 +74,14 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 53,
+    "hits_7d": 54,
     "latest": [
+      {
+        "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
+        "outlet": "Consumer Notice",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VWnBoYVAwVVV1X1lCT1Z1NVlKLVdUcFA2Vjg0NHl2MHAzTDdwcnc2Z0NXUEd1UnRIa0wyRVIzQ3VkdnVSTnB4aW5ieDg3Q1B1djB2ci12VW1zMy1tLUgtZ0ln?oc=5",
+        "published": "2026-12-02T08:00:00Z"
+      },
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
         "outlet": "Lawsuit Information Center",
@@ -117,12 +123,6 @@
         "outlet": "ABC30 Fresno",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdC1yUVp4QmxFdnlwNWxpX1lsRXk2QVpGMGktakpuNkEzeGhGR3VRYUhnRmpaaEh2NDN4TjlnOW1ROXE4aklOZEdfYmdFNUFJamh5Yk1rWDNpci1iME9YLXJFNHNSM09yQ050Yl9xR1pCYk9GeEFwUWdCSDRMLXpfdnd0d0tlM0FhOV80ZW9IWExYMDRmR3dzaEgxejJ4a21jQXFGbzVNcnp1TnfSAbABQVVfeXFMUENLNmxVVG5TM3BiUzRhSTRhcUp6MTg3UkpYci1KOFdaQ0tsS0pUQkRxZnYxRU5yMU5jRUJwcEVGeGZrLW9NT1d6TG1JX2kySDNNVzZzTGp1a2pSQ3lnM05tVlkxajE2Z1Y0bzg0anhrblFPSjFfVjNBTFp3aG5CSUxRdV96YzJrZVp3TjdaQkZYRDFqdjU3Mnd1cWJzbnI2cVF6MGVJRHQ5ZGx5UUh2U08?oc=5",
         "published": "2026-12-01T07:38:09Z"
-      },
-      {
-        "title": "Kentucky AG sounds alarm against Roblox, demands retailers remove product from shelves",
-        "outlet": "FOX19 | Cincinnati",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXQ0OURfNUtpTzltV08wR1RQaTBMdUpDYzRXcUlfWGFFVU5uTC1PV19DM3Z5dDdONEdRMjVFR05zbFNNNEdYamVKdXhnMVRnaTNzdi1TTlpyZzRCeC10aVNuOEZ3OXpLMkYxSU5UWGtrZW9CZVFTVjdScEp4MW9CVk5NLTZzbmVsdElCX2JvWHZuQ0N0aGtlWjQ2b3puc1N4aGdpUzd6V3JuSGZhTFdUeUhPcV8?oc=5",
-        "published": "2026-12-02T19:58:00Z"
       }
     ]
   },
