@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T21:49:12Z",
+  "as_of": "2026-12-07T03:25:01Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 57,
+    "hits_7d": 56,
     "latest": [
       {
         "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
@@ -96,15 +96,15 @@
       },
       {
         "title": "Kentucky attorney general asks retailers to remove Roblox gift cards",
-        "outlet": "WKYT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTktCUUozTmd6VmpaRHFhTlZvZFNDSXhYMzRDeEstY1ZsUW1Ub1RFaWlKVHRCOVF3WmdScDhRbl9ZeFd5azIyY0NYb0J0WG9LNGJEeC1EQ1VtaDFVMmxqX3hkbFBTZVY2M3N1eG9ld1pERXB1dlV6R1dPTFpaelVCWnFpNWpKclMzS0NKclJqT3VCdFA2NHJnZGZFMmFMelE?oc=5",
+        "outlet": "WSMV",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3BYdldqQlpqcUwzZVZaSGdOeklnSnU1a3R2cmIzM2dqV2JkNG5LdEtCS3h5MUEtSFl5aFotTVFCUThtSkdaTmlzeEM4Q3FuSDVGWThSN2VaSEVMUHUwempDdk10VmU1OXNLeUhlVGVYUkdIcHhkdjVFQnJpT081NktQYVp0YkNjWFdaeXhMOUJtaHMxZUlYeWFlcHpQVXM?oc=5",
         "published": "2026-12-02T16:27:00Z"
       },
       {
-        "title": "KY AG calls for stores to pull Roblox gift cards for holiday shopping season",
-        "outlet": "The Courier-Journal",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYmgyQW1OQWdENk9RQkxUeTQ4S2VWQi0wblNka3VIM28zUjdpeGxYMXdMTzk3VEFxZlE3UUk2WUNEc0liTTEyWThfS19DSkxlOGRua0FBTXlYT3NZRDZ6cFYxRDI0ZjZQT2RqR0xCczFITXVUandmcFRucEZ2OFBNYmFqbWZUbEtvYWF1NjZ0ZUVRUGtHaFZHMGptMVpxSkN3cGpPak5RZDdnR1ZwOENBYXI0bkd3WVFqcFktMXktMW44eFlYZEpNRllJcUphTVlWUkt3d2VQWDZVTHprYzI4?oc=5",
-        "published": "2026-12-02T21:58:00Z"
+        "title": "Ex-Marine from SoCal gets 6 years in federal prison for grooming Connecticut girl on Roblox",
+        "outlet": "KTLA",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaTM4WGowd255WGgzbzBmajBOMmZHcjVnSjRMOTg1WlNkTVV6TWlBNi02SjhYNWpuOGwxcmtJa3FDcUNOZmlEM0dQcjE4ek1uWjNDeWJodFBweVo3OE9QRGpZUlBwZm8zRWV4YzdvUGJPTzVLRWlrYllFZk5fQ19DMkdIaXlHdHpqNERGS1VVYmxmQVNwX1JuUlNqaExNaU5rMDIxVE9PNVBDbS1FZzZPSDdvdTlXMXNZODdpVHBlNHRyd2fSAcgBQVVfeXFMTVc5aHc2ek84ZmllY0ZyWmswR2ZpdmJ2MDRVUDZ3bUs4NmNneVZKWDV5dW1JRlNHVGdRRk5FZjhsYS12eEtYc0Npdi1UU1JhUEt5TDhveFdaMlZRUUZJeXBYMHU1WW9QREZpZ3NSMHozWEN0MFJZcFFGS1I2UVVRdnl2Mnc1bmEtUzJ2dmh6TjdqMW1yQ3Fyei03M2p2R01nZ0NXekZ6Q01jQ3duRVo1QUtTZzE1RkVyMVJ6c1BhZkVwODVqMGdldEw?oc=5",
+        "published": "2026-11-30T21:24:11Z"
       },
       {
         "title": "Kentucky AG sounds alarm against Roblox, demands retailers remove product from shelves",
@@ -113,10 +113,10 @@
         "published": "2026-12-02T19:58:00Z"
       },
       {
-        "title": "Ex-Marine from SoCal gets 6 years in federal prison for grooming Connecticut girl on Roblox",
-        "outlet": "KTLA",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaTM4WGowd255WGgzbzBmajBOMmZHcjVnSjRMOTg1WlNkTVV6TWlBNi02SjhYNWpuOGwxcmtJa3FDcUNOZmlEM0dQcjE4ek1uWjNDeWJodFBweVo3OE9QRGpZUlBwZm8zRWV4YzdvUGJPTzVLRWlrYllFZk5fQ19DMkdIaXlHdHpqNERGS1VVYmxmQVNwX1JuUlNqaExNaU5rMDIxVE9PNVBDbS1FZzZPSDdvdTlXMXNZODdpVHBlNHRyd2fSAcgBQVVfeXFMTVc5aHc2ek84ZmllY0ZyWmswR2ZpdmJ2MDRVUDZ3bUs4NmNneVZKWDV5dW1JRlNHVGdRRk5FZjhsYS12eEtYc0Npdi1UU1JhUEt5TDhveFdaMlZRUUZJeXBYMHU1WW9QREZpZ3NSMHozWEN0MFJZcFFGS1I2UVVRdnl2Mnc1bmEtUzJ2dmh6TjdqMW1yQ3Fyei03M2p2R01nZ0NXekZ6Q01jQ3duRVo1QUtTZzE1RkVyMVJ6c1BhZkVwODVqMGdldEw?oc=5",
-        "published": "2026-11-30T21:24:11Z"
+        "title": "KY AG calls for stores to pull Roblox gift cards for holiday shopping season",
+        "outlet": "The Courier-Journal",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYmgyQW1OQWdENk9RQkxUeTQ4S2VWQi0wblNka3VIM28zUjdpeGxYMXdMTzk3VEFxZlE3UUk2WUNEc0liTTEyWThfS19DSkxlOGRua0FBTXlYT3NZRDZ6cFYxRDI0ZjZQT2RqR0xCczFITXVUandmcFRucEZ2OFBNYmFqbWZUbEtvYWF1NjZ0ZUVRUGtHaFZHMGptMVpxSkN3cGpPak5RZDdnR1ZwOENBYXI0bkd3WVFqcFktMXktMW44eFlYZEpNRllJcUphTVlWUkt3d2VQWDZVTHprYzI4?oc=5",
+        "published": "2026-12-02T21:58:00Z"
       },
       {
         "title": "Kentucky AG urges retailers to pull Roblox gift cards this Christmas shopping season",
