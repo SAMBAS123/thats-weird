@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T04:19:50Z",
+  "as_of": "2026-12-08T16:38:21Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,13 +74,19 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 55,
+    "hits_7d": 50,
     "latest": [
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
         "outlet": "Lawsuit Information Center",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
         "published": "2026-12-03T16:35:44Z"
+      },
+      {
+        "title": "Lawsuit alleges predator used Roblox to groom, coerce then 7-year-old Indiana girl into sending sexually explicit material",
+        "outlet": "WTHR",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbGthLXR1cERPOXpuaklvaDd0dUdHUWNGQmRQb0xaVVFsTE5NQ3ZiSjRtcW5SWURyTXU3NlNWZkFpRUdKNmttaHVDMF9oZ2pLempmZ0FlZmpwTlBUZVAtY2pXNDF5ZFVRMEdKd1dpQW9BaTZHeTdMSmJFZnFHdXV4dXJ5eThnM3JMcG5YTVRUUTdYR2w0WUROWmxkeWhmRWN3QWlqUzJxTDNtVG9hVG5xUDBveDB1RlBpeEZ2OG5yNkwwVW92ZjZjYVJ4WXFTVTNLZFFhVWY0TXVyQm5LdTF1YWY5SVZYTEdkdjdqUzZhazFDM3l5czdiMFlmZ3hjbGYtZ2xMMkhJQ0l4Y1p2Y1hLZ2p0R3VVWTJKcjlDaUZKamtMNXRCQlNzSWJ3VGM?oc=5",
+        "published": "2026-12-08T06:28:00Z"
       },
       {
         "title": "Roblox Sexual Harassment Lawsuit Alleges Predator Targeted Boys Ages 4 and 7",
@@ -95,22 +101,16 @@
         "published": "2026-12-01T21:15:46Z"
       },
       {
-        "title": "Kentucky attorney general asks retailers to remove Roblox gift cards",
-        "outlet": "WSMV",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3BYdldqQlpqcUwzZVZaSGdOeklnSnU1a3R2cmIzM2dqV2JkNG5LdEtCS3h5MUEtSFl5aFotTVFCUThtSkdaTmlzeEM4Q3FuSDVGWThSN2VaSEVMUHUwempDdk10VmU1OXNLeUhlVGVYUkdIcHhkdjVFQnJpT081NktQYVp0YkNjWFdaeXhMOUJtaHMxZUlYeWFlcHpQVXM?oc=5",
-        "published": "2026-12-02T16:27:00Z"
-      },
-      {
-        "title": "Lawsuit filed against Roblox on behalf of Indiana girl, claiming she was sexually exploited on app",
-        "outlet": "Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVppTlVmdExJVkt3Z3FJdzVvOEJEaXJQTlZYRm5kWFQ0dl90cUFOOGNIYXZ6Qkd1NlJidHl4NXlkQU53T3pueGxJelpqTEVFcXN2cTJuY01JVWlQVnRCVG5vaDYwWjlBcEozZHc1c0lOUXpOVEViNWRKTVdfOEVkc25YWDMxc09yai1LRXJ2ME56b0U?oc=5",
-        "published": "2026-12-07T18:46:56Z"
-      },
-      {
         "title": "KY AG calls for stores to pull Roblox gift cards for holiday shopping season",
         "outlet": "The Courier-Journal",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYmgyQW1OQWdENk9RQkxUeTQ4S2VWQi0wblNka3VIM28zUjdpeGxYMXdMTzk3VEFxZlE3UUk2WUNEc0liTTEyWThfS19DSkxlOGRua0FBTXlYT3NZRDZ6cFYxRDI0ZjZQT2RqR0xCczFITXVUandmcFRucEZ2OFBNYmFqbWZUbEtvYWF1NjZ0ZUVRUGtHaFZHMGptMVpxSkN3cGpPak5RZDdnR1ZwOENBYXI0bkd3WVFqcFktMXktMW44eFlYZEpNRllJcUphTVlWUkt3d2VQWDZVTHprYzI4?oc=5",
         "published": "2026-12-02T21:58:00Z"
+      },
+      {
+        "title": "Kentucky attorney general asks retailers to remove Roblox gift cards",
+        "outlet": "WKYT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTktCUUozTmd6VmpaRHFhTlZvZFNDSXhYMzRDeEstY1ZsUW1Ub1RFaWlKVHRCOVF3WmdScDhRbl9ZeFd5azIyY0NYb0J0WG9LNGJEeC1EQ1VtaDFVMmxqX3hkbFBTZVY2M3N1eG9ld1pERXB1dlV6R1dPTFpaelVCWnFpNWpKclMzS0NKclJqT3VCdFA2NHJnZGZFMmFMelE?oc=5",
+        "published": "2026-12-02T16:27:00Z"
       },
       {
         "title": "Kentucky AG sounds alarm against Roblox, demands retailers remove product from shelves",
@@ -119,10 +119,10 @@
         "published": "2026-12-02T19:58:00Z"
       },
       {
-        "title": "Meta settlement should go for kids’ mental and physical health, South Dakota attorney general says",
-        "outlet": "South Dakota Searchlight",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUVRxUnlGZnA2UFFrUUktaW1seHY1MEdQM0JyeDkxbjJlc0ZHQ2RIYzlSZmVVZW43OGVKc0ZBNmJOZXY2VU9oZFVEMXUweWpFSEpPeDhUUmctZkF2V3B0NV94WFdiSm5oODJURDh2Rjdqam9UVndRaWg3c2ljVjllUzdYU2ZvUkY1SjJWcGQ5RFRQNmtSZUNXbWFaX29RUWJTYnUxakVyY1Vyb1dEaVFqWnZEZEJvODBRbl9XQlQyeFVpWk42M1Ffd1ZFZHpZN2Y2UmlxemxpM3RkdUU?oc=5",
-        "published": "2026-12-08T00:19:24Z"
+        "title": "Kentucky AG calls on stores to pull Roblox gift cards from shelves",
+        "outlet": "WLWT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0hHTEZKS3Z4ZWhaZThkUnFrd0tUZENpUWk1MnplUXFIU3RDNGZfdTREc3hOT2RhdFpHaFVyb1ZBTXBldUhuYmVERVhIWENEMlFnZUljQWlsaHpxZ1diZ1Q1MHE2UVpiazRjRjlhUWNOZmlXT1ZRNVY0Rk9BS1BEUHlqSTQzNlRycUJwYzBHbXhZZkhnTEZzaVNvejM?oc=5",
+        "published": "2026-12-03T00:19:00Z"
       }
     ]
   },
