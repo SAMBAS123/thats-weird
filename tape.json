@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T06:48:24Z",
+  "as_of": "2026-12-11T00:03:37Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,14 +74,8 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 45,
+    "hits_7d": 43,
     "latest": [
-      {
-        "title": "Roblox Child Sexual Abuse Lawsuit",
-        "outlet": "Lawsuit Information Center",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
-        "published": "2026-12-03T16:35:44Z"
-      },
       {
         "title": "Lawsuit alleges predator used Roblox to groom, coerce then 7-year-old Indiana girl into sending sexually explicit material",
         "outlet": "WTHR",
@@ -119,10 +113,16 @@
         "published": "2026-12-08T00:19:24Z"
       },
       {
-        "title": "Cornell’s New Roblox Club Fosters Community Around Childhood Game",
-        "outlet": "The Cornell Daily Sun",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXB3b01xYTFRV001SzZXT0FVbHZjU1FURFc2NkRicjFIcjN5WGJTYjV2ZDJEVzhmTGt0UlhoRG1QeWtselhNVmo4S0s4Sm8zcHJCaGM0ZGNRV0VCVVMxS2JPLWFWd0pfV2N3dzNtQUV2WDA3VjBoMmdKOEpjQzBiQk8wT2dJZDBtdC1Ka19NNXdteU9ZUjN1ekNCWndLTjE5NVMxZEVVTEVjU0RT?oc=5",
-        "published": "2026-12-03T07:08:13Z"
+        "title": "Discord lawsuit: Were you or your child sexually exploited on the platform?",
+        "outlet": "Top Class Actions",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkhNeEpsRURVTUk3Q1AtNXdCR2R3S1U3SWM2cERpUTVBdWN5TXJSTzBucEhVYlhncmpzR2xkcXR4TEl0SzQ4Q2JNeGdFaTRoTjlIUXF5RDlUTVlCSldwc2Rkd1o0MVh5QkFUUUZTNk01VnQwaFVjUlBtY2hoVHFQUHBDem1EbnNGbS10U3hTYWtnY0E?oc=5",
+        "published": "2026-12-07T08:00:00Z"
+      },
+      {
+        "title": "AG Coleman Calls on Stores to Take Roblox Gift Cards Off Shelves",
+        "outlet": "Beech Tree News",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2pNQlFrcThHWDhraE1GcUg3UG5mZEF6TU9Xdm45Q0lCMFBHM2xRZjZCdmJoT3Z5LVZoUC1DRmJvN1J0QlJvbUdiRjFrYzJrT25oUkRMQjZoNVFieHZYbnZCRkFxYUxobzhZb3BOWU1sQVo0aFZPZ0hfcVVxYWFnT3VUMzlqQ1M1QndJN3RwLVE5Rk0?oc=5",
+        "published": "2026-12-08T20:21:59Z"
       }
     ]
   },
