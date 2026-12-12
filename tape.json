@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T14:58:01Z",
+  "as_of": "2026-12-12T07:39:59Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,19 +74,19 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 46,
+    "hits_7d": 55,
     "latest": [
+      {
+        "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
+        "outlet": "Consumer Notice",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VWnBoYVAwVVV1X1lCT1Z1NVlKLVdUcFA2Vjg0NHl2MHAzTDdwcnc2Z0NXUEd1UnRIa0wyRVIzQ3VkdnVSTnB4aW5ieDg3Q1B1djB2ci12VW1zMy1tLUgtZ0ln?oc=5",
+        "published": "2026-12-07T08:00:00Z"
+      },
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
         "outlet": "Lawsuit Information Center",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
         "published": "2026-12-10T16:46:44Z"
-      },
-      {
-        "title": "Lawsuit alleges predator used Roblox to groom, coerce then 7-year-old Indiana girl into sending sexually explicit material",
-        "outlet": "WTHR",
-        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbGthLXR1cERPOXpuaklvaDd0dUdHUWNGQmRQb0xaVVFsTE5NQ3ZiSjRtcW5SWURyTXU3NlNWZkFpRUdKNmttaHVDMF9oZ2pLempmZ0FlZmpwTlBUZVAtY2pXNDF5ZFVRMEdKd1dpQW9BaTZHeTdMSmJFZnFHdXV4dXJ5eThnM3JMcG5YTVRUUTdYR2w0WUROWmxkeWhmRWN3QWlqUzJxTDNtVG9hVG5xUDBveDB1RlBpeEZ2OG5yNkwwVW92ZjZjYVJ4WXFTVTNLZFFhVWY0TXVyQm5LdTF1YWY5SVZYTEdkdjdqUzZhazFDM3l5czdiMFlmZ3hjbGYtZ2xMMkhJQ0l4Y1p2Y1hLZ2p0R3VVWTJKcjlDaUZKamtMNXRCQlNzSWJ3VGM?oc=5",
-        "published": "2026-12-08T06:28:00Z"
       },
       {
         "title": "Lawsuit filed against Roblox on behalf of Indiana girl, claiming she was sexually exploited on app",
@@ -95,34 +95,34 @@
         "published": "2026-12-07T18:46:00Z"
       },
       {
+        "title": "Okaloosa teen files landmark lawsuit against Roblox & Discord",
+        "outlet": "Mid Bay News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVW5kLXdacG5mWGZ4U1BfZjhVemhRNFRNYjZab2lfVVM2RzZxU3QxaXREUG5uZWxwTlpqXzdCVWdveTFsRE9pMmFaOGZ4TEtvYXE1NmlvcmRXTVNwM210NnQyY0lhZ2hkVHlhdTRoNUhmZDZkZGcwVEZsSngyRnFvd21ISlpOS1g0NUFyY2Nxdkk?oc=5",
+        "published": "2026-12-09T16:00:00Z"
+      },
+      {
         "title": "Roblox Sexual Harassment Lawsuit Alleges Predator Targeted Boys Ages 4 and 7",
         "outlet": "AboutLawsuits.com",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGhETVlCd2RSUXhjVFl0NVA3NU9TeVZ5QU00eGdkUjI0cGFWOVk4bWlqcVowTkNNY2lNbXRLNHJsTFRjQXlYSE1wMUFOUXlIU1lpYjh2blJobTM4cnBMY1VjalJsYWhudUxQdXlvWXBqR2g3TWlDUENYTEFlTFZENTk1ckduLUt1enZvSnM2TTJhSHBLdXI0Rk5hY2lYT2FPSFhn?oc=5",
         "published": "2026-12-07T15:00:00Z"
       },
       {
-        "title": "YouTube Lawsuit 2026: Who Qualifies & How to File",
-        "outlet": "Consumer Notice",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IekJ5WGt5dmU2M0ZpUmFHaGRUeEdvcWwza1o5alp2UUhvUjJNTnpuRGxsTmFRWXFYampWZ0JXczJFczJweEhmMjhCX3MtYzh5bUhod1UtT0duckxIa25QT3FMNXZEZmZRYk1MSW42d3pYd2Z5UzlLZmtJRQ?oc=5",
-        "published": "2026-12-07T08:00:00Z"
+        "title": "Kentucky leads multi-state lawsuit questioning child safety on Roblox",
+        "outlet": "WKRC",
+        "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWVBHVW9hSDVKbFN0QnNBYXQ2ZnQxRGpPSUxSNHNvUXREUGZha0hXQ2dRck1hUUNWR1dXcW0yVkhYRTBpV1pMeWk4SGNyUTRRNFRSNldLN1dWUm5aczFzeDBiRENjYWNJNDZUcHpvSmxpTVVDdWh3eE9GYm1XOFItY0NNTHVYRzhEXzZlVXhNTExXVHdKUkFsblhBekdSWlNWTTlVeUFxZkRfNXRuWEZuMTB2U28xakZOMkI0bkVfUHhLNVM0N25jSFBmSTdlcjZ4bmJibThvbk9ZMUVjYU02SmlHazhjTHlhTVdMY1Q0QWxsT2ctNmJkMXZEejRTM3BkY2hVdk9SLVVORnlPb2J4SFpGOU8yMURMZkg5MVR4LUZqcVlKd1cwVXI5MEJwWGFuQmRMT1FEZlJUOVc5Z2o5TzRlZGQwX1FqZTljSQ?oc=5",
+        "published": "2026-12-11T21:09:43Z"
       },
       {
-        "title": "Meta settlement should go for kids’ mental and physical health, South Dakota attorney general says",
-        "outlet": "South Dakota Searchlight",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUVRxUnlGZnA2UFFrUUktaW1seHY1MEdQM0JyeDkxbjJlc0ZHQ2RIYzlSZmVVZW43OGVKc0ZBNmJOZXY2VU9oZFVEMXUweWpFSEpPeDhUUmctZkF2V3B0NV94WFdiSm5oODJURDh2Rjdqam9UVndRaWg3c2ljVjllUzdYU2ZvUkY1SjJWcGQ5RFRQNmtSZUNXbWFaX29RUWJTYnUxakVyY1Vyb1dEaVFqWnZEZEJvODBRbl9XQlQyeFVpWk42M1Ffd1ZFZHpZN2Y2UmlxemxpM3RkdUU?oc=5",
-        "published": "2026-12-08T00:19:24Z"
+        "title": "Roblox Settlement: State Deals vs. Individual Case Value",
+        "outlet": "Consumer Notice",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56d2s1LXBvcEFmanc1VnRaUW5idmxJOFVCcGwxMXUtVFo4cDM4RG1CQWZSRUZ0MHhBTjZrLXBHMGJUU1BiejhLX2tGNU1iSndUeVZSaU5CNlJPMUpEY0k5aWdaZTFDWVRJUVQzYTZ2b0c?oc=5",
+        "published": "2026-12-07T08:00:00Z"
       },
       {
         "title": "Discord lawsuit: Were you or your child sexually exploited on the platform?",
         "outlet": "Top Class Actions",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkhNeEpsRURVTUk3Q1AtNXdCR2R3S1U3SWM2cERpUTVBdWN5TXJSTzBucEhVYlhncmpzR2xkcXR4TEl0SzQ4Q2JNeGdFaTRoTjlIUXF5RDlUTVlCSldwc2Rkd1o0MVh5QkFUUUZTNk01VnQwaFVjUlBtY2hoVHFQUHBDem1EbnNGbS10U3hTYWtnY0E?oc=5",
         "published": "2026-12-07T08:00:00Z"
-      },
-      {
-        "title": "AG Coleman Calls on Stores to Take Roblox Gift Cards Off Shelves",
-        "outlet": "Beech Tree News",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2pNQlFrcThHWDhraE1GcUg3UG5mZEF6TU9Xdm45Q0lCMFBHM2xRZjZCdmJoT3Z5LVZoUC1DRmJvN1J0QlJvbUdiRjFrYzJrT25oUkRMQjZoNVFieHZYbnZCRkFxYUxobzhZb3BOWU1sQVo0aFZPZ0hfcVVxYWFnT3VUMzlqQ1M1QndJN3RwLVE5Rk0?oc=5",
-        "published": "2026-12-08T20:21:59Z"
       }
     ]
   },
