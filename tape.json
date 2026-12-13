@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T00:01:21Z",
+  "as_of": "2026-12-13T13:20:10Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 53,
+    "hits_7d": 58,
     "latest": [
       {
         "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
@@ -95,16 +95,16 @@
         "published": "2026-12-09T16:00:00Z"
       },
       {
-        "title": "Roblox Sexual Harassment Lawsuit Alleges Predator Targeted Boys Ages 4 and 7",
-        "outlet": "AboutLawsuits.com",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGhETVlCd2RSUXhjVFl0NVA3NU9TeVZ5QU00eGdkUjI0cGFWOVk4bWlqcVowTkNNY2lNbXRLNHJsTFRjQXlYSE1wMUFOUXlIU1lpYjh2blJobTM4cnBMY1VjalJsYWhudUxQdXlvWXBqR2g3TWlDUENYTEFlTFZENTk1ckduLUt1enZvSnM2TTJhSHBLdXI0Rk5hY2lYT2FPSFhn?oc=5",
-        "published": "2026-12-07T15:00:00Z"
-      },
-      {
         "title": "Kentucky leads multi-state lawsuit questioning child safety on Roblox",
         "outlet": "WKRC",
         "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWVBHVW9hSDVKbFN0QnNBYXQ2ZnQxRGpPSUxSNHNvUXREUGZha0hXQ2dRck1hUUNWR1dXcW0yVkhYRTBpV1pMeWk4SGNyUTRRNFRSNldLN1dWUm5aczFzeDBiRENjYWNJNDZUcHpvSmxpTVVDdWh3eE9GYm1XOFItY0NNTHVYRzhEXzZlVXhNTExXVHdKUkFsblhBekdSWlNWTTlVeUFxZkRfNXRuWEZuMTB2U28xakZOMkI0bkVfUHhLNVM0N25jSFBmSTdlcjZ4bmJibThvbk9ZMUVjYU02SmlHazhjTHlhTVdMY1Q0QWxsT2ctNmJkMXZEejRTM3BkY2hVdk9SLVVORnlPb2J4SFpGOU8yMURMZkg5MVR4LUZqcVlKd1cwVXI5MEJwWGFuQmRMT1FEZlJUOVc5Z2o5TzRlZGQwX1FqZTljSQ?oc=5",
         "published": "2026-12-11T21:09:43Z"
+      },
+      {
+        "title": "Roblox Sexual Harassment Lawsuit Alleges Predator Targeted Boys Ages 4 and 7",
+        "outlet": "AboutLawsuits.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGhETVlCd2RSUXhjVFl0NVA3NU9TeVZ5QU00eGdkUjI0cGFWOVk4bWlqcVowTkNNY2lNbXRLNHJsTFRjQXlYSE1wMUFOUXlIU1lpYjh2blJobTM4cnBMY1VjalJsYWhudUxQdXlvWXBqR2g3TWlDUENYTEFlTFZENTk1ckduLUt1enZvSnM2TTJhSHBLdXI0Rk5hY2lYT2FPSFhn?oc=5",
+        "published": "2026-12-07T15:00:00Z"
       },
       {
         "title": "Lawsuit filed against Roblox on behalf of Indiana girl, claiming she was sexually exploited on app",
