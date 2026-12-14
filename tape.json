@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T05:00:08Z",
+  "as_of": "2026-12-14T22:28:14Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,25 +74,19 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 58,
+    "hits_7d": 56,
     "latest": [
       {
-        "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
+        "title": "Lawsuit alleges predator used Roblox to groom, coerce then 7-year-old Indiana girl into sending sexually explicit material",
+        "outlet": "WTHR",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbGthLXR1cERPOXpuaklvaDd0dUdHUWNGQmRQb0xaVVFsTE5NQ3ZiSjRtcW5SWURyTXU3NlNWZkFpRUdKNmttaHVDMF9oZ2pLempmZ0FlZmpwTlBUZVAtY2pXNDF5ZFVRMEdKd1dpQW9BaTZHeTdMSmJFZnFHdXV4dXJ5eThnM3JMcG5YTVRUUTdYR2w0WUROWmxkeWhmRWN3QWlqUzJxTDNtVG9hVG5xUDBveDB1RlBpeEZ2OG5yNkwwVW92ZjZjYVJ4WXFTVTNLZFFhVWY0TXVyQm5LdTF1YWY5SVZYTEdkdjdqUzZhazFDM3l5czdiMFlmZ3hjbGYtZ2xMMkhJQ0l4Y1p2Y1hLZ2p0R3VVWTJKcjlDaUZKamtMNXRCQlNzSWJ3VGM?oc=5",
+        "published": "2026-12-08T06:28:00Z"
+      },
+      {
+        "title": "Is Roblox Safe for Kids? Risks and Parental Controls",
         "outlet": "Consumer Notice",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VWnBoYVAwVVV1X1lCT1Z1NVlKLVdUcFA2Vjg0NHl2MHAzTDdwcnc2Z0NXUEd1UnRIa0wyRVIzQ3VkdnVSTnB4aW5ieDg3Q1B1djB2ci12VW1zMy1tLUgtZ0ln?oc=5",
-        "published": "2026-12-07T08:00:00Z"
-      },
-      {
-        "title": "Roblox Child Sexual Abuse Lawsuit",
-        "outlet": "Lawsuit Information Center",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
-        "published": "2026-12-10T16:46:44Z"
-      },
-      {
-        "title": "Okaloosa teen files landmark lawsuit against Roblox & Discord",
-        "outlet": "Mid Bay News",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVW5kLXdacG5mWGZ4U1BfZjhVemhRNFRNYjZab2lfVVM2RzZxU3QxaXREUG5uZWxwTlpqXzdCVWdveTFsRE9pMmFaOGZ4TEtvYXE1NmlvcmRXTVNwM210NnQyY0lhZ2hkVHlhdTRoNUhmZDZkZGcwVEZsSngyRnFvd21ISlpOS1g0NUFyY2Nxdkk?oc=5",
-        "published": "2026-12-09T16:00:00Z"
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FSXdVNDViS0xqVmkzbndjdlhVR1BRWWtrTS1wOS1wSW01ejY0VWJCVWNKaTFwcklfVEJCcXFabHhCa0tXcTJQU3BDUl9mbmRpaUREcm9yR0tlc05aUnEzTXVB?oc=5",
+        "published": "2026-12-11T08:00:00Z"
       },
       {
         "title": "Kentucky leads multi-state lawsuit questioning child safety on Roblox",
@@ -101,22 +95,28 @@
         "published": "2026-12-11T21:09:43Z"
       },
       {
-        "title": "Roblox Sexual Harassment Lawsuit Alleges Predator Targeted Boys Ages 4 and 7",
+        "title": "Okaloosa teen files landmark lawsuit against Roblox & Discord",
+        "outlet": "Mid Bay News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVW5kLXdacG5mWGZ4U1BfZjhVemhRNFRNYjZab2lfVVM2RzZxU3QxaXREUG5uZWxwTlpqXzdCVWdveTFsRE9pMmFaOGZ4TEtvYXE1NmlvcmRXTVNwM210NnQyY0lhZ2hkVHlhdTRoNUhmZDZkZGcwVEZsSngyRnFvd21ISlpOS1g0NUFyY2Nxdkk?oc=5",
+        "published": "2026-12-09T16:00:00Z"
+      },
+      {
+        "title": "Roblox Child Sexual Abuse Lawsuit",
+        "outlet": "Lawsuit Information Center",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
+        "published": "2026-12-10T16:46:44Z"
+      },
+      {
+        "title": "Lawsuit Alleges Online Video Games Were Intentionally Designed to Addict Children",
         "outlet": "AboutLawsuits.com",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGhETVlCd2RSUXhjVFl0NVA3NU9TeVZ5QU00eGdkUjI0cGFWOVk4bWlqcVowTkNNY2lNbXRLNHJsTFRjQXlYSE1wMUFOUXlIU1lpYjh2blJobTM4cnBMY1VjalJsYWhudUxQdXlvWXBqR2g3TWlDUENYTEFlTFZENTk1ckduLUt1enZvSnM2TTJhSHBLdXI0Rk5hY2lYT2FPSFhn?oc=5",
-        "published": "2026-12-07T15:00:00Z"
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUZSemNJZ0hqVXMxamxvYm9JcFJrcFVfblhNYldzMkNDTG1ad3I0ZWl3cFRxbzQ1VnFBaUU3aC12ekxxelk0M0RZSFZ5QlRHT1lUbzk5N2lLaXIwTGwyYVlteTBKX2pkalJNN3d5QTE2TkQxc3h6U2ZyQ2FOSEMtbU1pLUlCVGhuUFZrMmJvZTd6RnprTkpOYnBsOFpycWFm?oc=5",
+        "published": "2026-12-14T15:00:00Z"
       },
       {
-        "title": "Lawsuit filed against Roblox on behalf of Indiana girl, claiming she was sexually exploited on app",
-        "outlet": "Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVppTlVmdExJVkt3Z3FJdzVvOEJEaXJQTlZYRm5kWFQ0dl90cUFOOGNIYXZ6Qkd1NlJidHl4NXlkQU53T3pueGxJelpqTEVFcXN2cTJuY01JVWlQVnRCVG5vaDYwWjlBcEozZHc1c0lOUXpOVEViNWRKTVdfOEVkc25YWDMxc09yai1LRXJ2ME56b0U?oc=5",
-        "published": "2026-12-07T18:46:56Z"
-      },
-      {
-        "title": "Roblox Settlement: State Deals vs. Individual Case Value",
-        "outlet": "Consumer Notice",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56d2s1LXBvcEFmanc1VnRaUW5idmxJOFVCcGwxMXUtVFo4cDM4RG1CQWZSRUZ0MHhBTjZrLXBHMGJUU1BiejhLX2tGNU1iSndUeVZSaU5CNlJPMUpEY0k5aWdaZTFDWVRJUVQzYTZ2b0c?oc=5",
-        "published": "2026-12-07T08:00:00Z"
+        "title": "Congress Targets Forced Arbitration in Roblox Child Sexual Abuse Cases",
+        "outlet": "The Legal Examiner",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3IxeUxmREJFMzRFRFZfNTF5elVUSGRVY3Jwd0hEdy01eHdhVWxkc0xmODJGMXhYeWppQkdTbTdVRkhQbElMcFJUTVMwbmgzeUFMVHVBMFVpSmJtenR5RjViemhVQl83MkZYUUVNVFc2X2drTUJ3bS1Ea2N1UzhnVE9zRTUwMFlpem9ETEYzaWd1Y1RSUmMxeWc4eDFBeVF3bENBaVc5ZjZHV2lOU1AzWmRNa3pyUQ?oc=5",
+        "published": "2026-12-14T12:12:40Z"
       },
       {
         "title": "Meta settlement should go for kids’ mental and physical health, South Dakota attorney general says",
@@ -171,7 +171,6 @@
     }
   ],
   "errors": [
-    "courtlistener: HTTP Error 401: Unauthorized",
-    "news: HTTP Error 503: Service Unavailable"
+    "courtlistener: HTTP Error 401: Unauthorized"
   ]
 }
