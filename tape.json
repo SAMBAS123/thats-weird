@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T22:28:14Z",
+  "as_of": "2026-12-15T16:44:25Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,25 +74,13 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 56,
+    "hits_7d": 45,
     "latest": [
       {
-        "title": "Lawsuit alleges predator used Roblox to groom, coerce then 7-year-old Indiana girl into sending sexually explicit material",
-        "outlet": "WTHR",
-        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbGthLXR1cERPOXpuaklvaDd0dUdHUWNGQmRQb0xaVVFsTE5NQ3ZiSjRtcW5SWURyTXU3NlNWZkFpRUdKNmttaHVDMF9oZ2pLempmZ0FlZmpwTlBUZVAtY2pXNDF5ZFVRMEdKd1dpQW9BaTZHeTdMSmJFZnFHdXV4dXJ5eThnM3JMcG5YTVRUUTdYR2w0WUROWmxkeWhmRWN3QWlqUzJxTDNtVG9hVG5xUDBveDB1RlBpeEZ2OG5yNkwwVW92ZjZjYVJ4WXFTVTNLZFFhVWY0TXVyQm5LdTF1YWY5SVZYTEdkdjdqUzZhazFDM3l5czdiMFlmZ3hjbGYtZ2xMMkhJQ0l4Y1p2Y1hLZ2p0R3VVWTJKcjlDaUZKamtMNXRCQlNzSWJ3VGM?oc=5",
-        "published": "2026-12-08T06:28:00Z"
-      },
-      {
-        "title": "Is Roblox Safe for Kids? Risks and Parental Controls",
+        "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
         "outlet": "Consumer Notice",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FSXdVNDViS0xqVmkzbndjdlhVR1BRWWtrTS1wOS1wSW01ejY0VWJCVWNKaTFwcklfVEJCcXFabHhCa0tXcTJQU3BDUl9mbmRpaUREcm9yR0tlc05aUnEzTXVB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VWnBoYVAwVVV1X1lCT1Z1NVlKLVdUcFA2Vjg0NHl2MHAzTDdwcnc2Z0NXUEd1UnRIa0wyRVIzQ3VkdnVSTnB4aW5ieDg3Q1B1djB2ci12VW1zMy1tLUgtZ0ln?oc=5",
         "published": "2026-12-11T08:00:00Z"
-      },
-      {
-        "title": "Kentucky leads multi-state lawsuit questioning child safety on Roblox",
-        "outlet": "WKRC",
-        "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWVBHVW9hSDVKbFN0QnNBYXQ2ZnQxRGpPSUxSNHNvUXREUGZha0hXQ2dRck1hUUNWR1dXcW0yVkhYRTBpV1pMeWk4SGNyUTRRNFRSNldLN1dWUm5aczFzeDBiRENjYWNJNDZUcHpvSmxpTVVDdWh3eE9GYm1XOFItY0NNTHVYRzhEXzZlVXhNTExXVHdKUkFsblhBekdSWlNWTTlVeUFxZkRfNXRuWEZuMTB2U28xakZOMkI0bkVfUHhLNVM0N25jSFBmSTdlcjZ4bmJibThvbk9ZMUVjYU02SmlHazhjTHlhTVdMY1Q0QWxsT2ctNmJkMXZEejRTM3BkY2hVdk9SLVVORnlPb2J4SFpGOU8yMURMZkg5MVR4LUZqcVlKd1cwVXI5MEJwWGFuQmRMT1FEZlJUOVc5Z2o5TzRlZGQwX1FqZTljSQ?oc=5",
-        "published": "2026-12-11T21:09:43Z"
       },
       {
         "title": "Okaloosa teen files landmark lawsuit against Roblox & Discord",
@@ -101,10 +89,22 @@
         "published": "2026-12-09T16:00:00Z"
       },
       {
+        "title": "Kentucky leads multi-state lawsuit questioning child safety on Roblox",
+        "outlet": "WKRC",
+        "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWVBHVW9hSDVKbFN0QnNBYXQ2ZnQxRGpPSUxSNHNvUXREUGZha0hXQ2dRck1hUUNWR1dXcW0yVkhYRTBpV1pMeWk4SGNyUTRRNFRSNldLN1dWUm5aczFzeDBiRENjYWNJNDZUcHpvSmxpTVVDdWh3eE9GYm1XOFItY0NNTHVYRzhEXzZlVXhNTExXVHdKUkFsblhBekdSWlNWTTlVeUFxZkRfNXRuWEZuMTB2U28xakZOMkI0bkVfUHhLNVM0N25jSFBmSTdlcjZ4bmJibThvbk9ZMUVjYU02SmlHazhjTHlhTVdMY1Q0QWxsT2ctNmJkMXZEejRTM3BkY2hVdk9SLVVORnlPb2J4SFpGOU8yMURMZkg5MVR4LUZqcVlKd1cwVXI5MEJwWGFuQmRMT1FEZlJUOVc5Z2o5TzRlZGQwX1FqZTljSQ?oc=5",
+        "published": "2026-12-11T21:09:43Z"
+      },
+      {
         "title": "Roblox Child Sexual Abuse Lawsuit",
         "outlet": "Lawsuit Information Center",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
         "published": "2026-12-10T16:46:44Z"
+      },
+      {
+        "title": "Roblox Child Sexual Abuse Lawsuits and Forced Arbitration",
+        "outlet": "The Legal Examiner",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3IxeUxmREJFMzRFRFZfNTF5elVUSGRVY3Jwd0hEdy01eHdhVWxkc0xmODJGMXhYeWppQkdTbTdVRkhQbElMcFJUTVMwbmgzeUFMVHVBMFVpSmJtenR5RjViemhVQl83MkZYUUVNVFc2X2drTUJ3bS1Ea2N1UzhnVE9zRTUwMFlpem9ETEYzaWd1Y1RSUmMxeWc4eDFBeVF3bENBaVc5ZjZHV2lOU1AzWmRNa3pyUQ?oc=5",
+        "published": "2026-12-14T12:12:40Z"
       },
       {
         "title": "Lawsuit Alleges Online Video Games Were Intentionally Designed to Addict Children",
@@ -113,16 +113,16 @@
         "published": "2026-12-14T15:00:00Z"
       },
       {
-        "title": "Congress Targets Forced Arbitration in Roblox Child Sexual Abuse Cases",
-        "outlet": "The Legal Examiner",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3IxeUxmREJFMzRFRFZfNTF5elVUSGRVY3Jwd0hEdy01eHdhVWxkc0xmODJGMXhYeWppQkdTbTdVRkhQbElMcFJUTVMwbmgzeUFMVHVBMFVpSmJtenR5RjViemhVQl83MkZYUUVNVFc2X2drTUJ3bS1Ea2N1UzhnVE9zRTUwMFlpem9ETEYzaWd1Y1RSUmMxeWc4eDFBeVF3bENBaVc5ZjZHV2lOU1AzWmRNa3pyUQ?oc=5",
-        "published": "2026-12-14T12:12:40Z"
+        "title": "Is Roblox Safe for Kids? Risks and Parental Controls",
+        "outlet": "Consumer Notice",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FSXdVNDViS0xqVmkzbndjdlhVR1BRWWtrTS1wOS1wSW01ejY0VWJCVWNKaTFwcklfVEJCcXFabHhCa0tXcTJQU3BDUl9mbmRpaUREcm9yR0tlc05aUnEzTXVB?oc=5",
+        "published": "2026-12-11T08:00:00Z"
       },
       {
-        "title": "Meta settlement should go for kids’ mental and physical health, South Dakota attorney general says",
-        "outlet": "South Dakota Searchlight",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUVRxUnlGZnA2UFFrUUktaW1seHY1MEdQM0JyeDkxbjJlc0ZHQ2RIYzlSZmVVZW43OGVKc0ZBNmJOZXY2VU9oZFVEMXUweWpFSEpPeDhUUmctZkF2V3B0NV94WFdiSm5oODJURDh2Rjdqam9UVndRaWg3c2ljVjllUzdYU2ZvUkY1SjJWcGQ5RFRQNmtSZUNXbWFaX29RUWJTYnUxakVyY1Vyb1dEaVFqWnZEZEJvODBRbl9XQlQyeFVpWk42M1Ffd1ZFZHpZN2Y2UmlxemxpM3RkdUU?oc=5",
-        "published": "2026-12-08T00:19:24Z"
+        "title": "Roblox’s child safety under scrutiny in Senate hearing",
+        "outlet": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMzhZQ3l2d2JtUFFfdXZYekl6aWVYbVcwaW9wZi1LR0dVR0sxWktLekUyNXJERjVodVM2NWNXdTh0MXNFYkFfelA3WkFHTFZHZzN3d3hMZTM4U0pzZmNyLdIBXEFVX3lxTE5SNFJGRlVEbW8tUzN5dWM1QVlZZ0hGYjBkcm1nNHdfTFJvU3J4eEMzVmR6OVVBWmFxbUhWZkxYSGFSTlNkQkN0X25iV3F3SVdSQlAzRkJ5S0hybFBh?oc=5",
+        "published": "2026-12-14T22:57:23Z"
       }
     ]
   },
