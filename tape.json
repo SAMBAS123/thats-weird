@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T08:01:06Z",
+  "as_of": "2026-12-16T18:54:21Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 46,
+    "hits_7d": 40,
     "latest": [
       {
         "title": "Roblox Settlement: State Deals vs. Individual Case Value",
@@ -87,12 +87,6 @@
         "outlet": "WKRC",
         "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWVBHVW9hSDVKbFN0QnNBYXQ2ZnQxRGpPSUxSNHNvUXREUGZha0hXQ2dRck1hUUNWR1dXcW0yVkhYRTBpV1pMeWk4SGNyUTRRNFRSNldLN1dWUm5aczFzeDBiRENjYWNJNDZUcHpvSmxpTVVDdWh3eE9GYm1XOFItY0NNTHVYRzhEXzZlVXhNTExXVHdKUkFsblhBekdSWlNWTTlVeUFxZkRfNXRuWEZuMTB2U28xakZOMkI0bkVfUHhLNVM0N25jSFBmSTdlcjZ4bmJibThvbk9ZMUVjYU02SmlHazhjTHlhTVdMY1Q0QWxsT2ctNmJkMXZEejRTM3BkY2hVdk9SLVVORnlPb2J4SFpGOU8yMURMZkg5MVR4LUZqcVlKd1cwVXI5MEJwWGFuQmRMT1FEZlJUOVc5Z2o5TzRlZGQwX1FqZTljSQ?oc=5",
         "published": "2026-12-11T21:09:43Z"
-      },
-      {
-        "title": "Okaloosa teen files landmark lawsuit against Roblox & Discord",
-        "outlet": "Mid Bay News",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVW5kLXdacG5mWGZ4U1BfZjhVemhRNFRNYjZab2lfVVM2RzZxU3QxaXREUG5uZWxwTlpqXzdCVWdveTFsRE9pMmFaOGZ4TEtvYXE1NmlvcmRXTVNwM210NnQyY0lhZ2hkVHlhdTRoNUhmZDZkZGcwVEZsSngyRnFvd21ISlpOS1g0NUFyY2Nxdkk?oc=5",
-        "published": "2026-12-09T16:00:00Z"
       },
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
@@ -113,16 +107,22 @@
         "published": "2026-12-14T12:12:40Z"
       },
       {
+        "title": "Roblox’s child safety under scrutiny in Senate hearing",
+        "outlet": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JTkJ5ck5yYVQxdlB3bGljc3pEYjlGOWZhZE5POWxKZmItN0FfeFFQQWFmbmRfcUc0NWxHSmpZcnVDdGxNVjJvXy03TTRpUER4Y3oyNUR4NmdNd2RFdHJZ0gFcQVVfeXFMTlI0UkZGVURtby1TM3l1YzVBWVlnSEZiMGRybWc0d19MUm9Tcnh4QzNWZHo5VUFaYXFtSFZmTFhIYVJOU2RCQ3RfbmJXcXdJV1JCUDNGQnlLSHJsUGE?oc=5",
+        "published": "2026-12-15T02:02:25Z"
+      },
+      {
         "title": "Is Roblox Safe for Kids? Risks and Parental Controls",
         "outlet": "Consumer Notice",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FSXdVNDViS0xqVmkzbndjdlhVR1BRWWtrTS1wOS1wSW01ejY0VWJCVWNKaTFwcklfVEJCcXFabHhCa0tXcTJQU3BDUl9mbmRpaUREcm9yR0tlc05aUnEzTXVB?oc=5",
         "published": "2026-12-11T08:00:00Z"
       },
       {
-        "title": "A cyber danger minefield: Conversations to have with your child about staying safe online",
-        "outlet": "Ladue News",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS3FoSEZKYnQtSm9PTzlEUjQwV1N4QU5XVEJxRTAtZ0s2aVJkaUtWZmt0RXpmNmlFVDBTLW0zOFc3UjJ5bV9WUmxpdW01NHd3MDVfQkJXT2Y5MV9WaVN2N1p1Wk5OWjVHM01pdUFsdWo3ZGdaMXNoYjhFU3RtNGUyQXZNaDJKSkJ4WGJLYURoSk9vQk5CQkotX2JPLVRuTFRvWTF5MjQ0cWNfOW5QTGdXV20xS0htV05CczBHbjE2bmJFWFhRdGVUS1RUMTY1cFVOajhFdnUwMUd5eS1LVWdwcWp2RkZJUHBSV3NOUWw2cUE?oc=5",
-        "published": "2026-12-15T17:27:00Z"
+        "title": "Roblox-linked rape case in Baltimore County sparks calls for tighter controls",
+        "outlet": "WBFF",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVm9EMXlRTlpjNjRtWWR6NlhYZUJzSnVIOUhrT181T0JZUnFIMVZHTkg4TTZ6b3R6ck9xbGpGZ2tPZzdvWHJPNkYtQmRIV3Q3enU3OXZMTjNZbHpaY2IyTGxoYVJTVDg3X0pxQ0w4MGlGRkdaRzBnV1QwS28zNDluR2lxMUZuYkZpS25sTjlMSEJDUHI0OHFYRkZqTXRaZWE3SzZNWE9paFN5QUtYU1VLYkhpb3o0LUljYnViV1RIV3ZHN2hGeDRuRURWZ0phdVBuOGZXZg?oc=5",
+        "published": "2026-12-16T03:24:15Z"
       }
     ]
   },
