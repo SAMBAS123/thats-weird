@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T18:54:21Z",
+  "as_of": "2026-12-17T00:54:34Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 40,
+    "hits_7d": 44,
     "latest": [
       {
         "title": "Roblox Settlement: State Deals vs. Individual Case Value",
@@ -83,16 +83,16 @@
         "published": "2026-12-11T08:00:00Z"
       },
       {
+        "title": "Roblox Child Sexual Abuse Lawsuit",
+        "outlet": "Lawsuit Information Center",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
+        "published": "2026-12-16T17:56:44Z"
+      },
+      {
         "title": "Kentucky leads multi-state lawsuit questioning child safety on Roblox",
         "outlet": "WKRC",
         "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWVBHVW9hSDVKbFN0QnNBYXQ2ZnQxRGpPSUxSNHNvUXREUGZha0hXQ2dRck1hUUNWR1dXcW0yVkhYRTBpV1pMeWk4SGNyUTRRNFRSNldLN1dWUm5aczFzeDBiRENjYWNJNDZUcHpvSmxpTVVDdWh3eE9GYm1XOFItY0NNTHVYRzhEXzZlVXhNTExXVHdKUkFsblhBekdSWlNWTTlVeUFxZkRfNXRuWEZuMTB2U28xakZOMkI0bkVfUHhLNVM0N25jSFBmSTdlcjZ4bmJibThvbk9ZMUVjYU02SmlHazhjTHlhTVdMY1Q0QWxsT2ctNmJkMXZEejRTM3BkY2hVdk9SLVVORnlPb2J4SFpGOU8yMURMZkg5MVR4LUZqcVlKd1cwVXI5MEJwWGFuQmRMT1FEZlJUOVc5Z2o5TzRlZGQwX1FqZTljSQ?oc=5",
         "published": "2026-12-11T21:09:43Z"
-      },
-      {
-        "title": "Roblox Child Sexual Abuse Lawsuit",
-        "outlet": "Lawsuit Information Center",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
-        "published": "2026-12-10T16:46:44Z"
       },
       {
         "title": "Lawsuit Alleges Online Video Games Were Intentionally Designed to Addict Children",
@@ -119,10 +119,10 @@
         "published": "2026-12-11T08:00:00Z"
       },
       {
-        "title": "Roblox-linked rape case in Baltimore County sparks calls for tighter controls",
-        "outlet": "WBFF",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVm9EMXlRTlpjNjRtWWR6NlhYZUJzSnVIOUhrT181T0JZUnFIMVZHTkg4TTZ6b3R6ck9xbGpGZ2tPZzdvWHJPNkYtQmRIV3Q3enU3OXZMTjNZbHpaY2IyTGxoYVJTVDg3X0pxQ0w4MGlGRkdaRzBnV1QwS28zNDluR2lxMUZuYkZpS25sTjlMSEJDUHI0OHFYRkZqTXRaZWE3SzZNWE9paFN5QUtYU1VLYkhpb3o0LUljYnViV1RIV3ZHN2hGeDRuRURWZ0phdVBuOGZXZg?oc=5",
-        "published": "2026-12-16T03:24:15Z"
+        "title": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county",
+        "outlet": "Miami Herald",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF0eTRqdlVJeExneXRRbVdVVm9GX0NUQTZtaEhRQmtDSlhiY25sd0wyTXJpRjhzNmt2b3FUS2RPdjBaZWN1SGMzZGVVNWdSMktlSFVMYW5uLTlYTHV2NzZNOTNDTmxiY3hpTjgzc2Y5d3J2dkMtdnpzQm16RVVCZ0VudllyOEV3WjBTVDZBREFzTnfSAZMBQVVfeXFMT2d2VjVJNTZ1OGwyUkdmTUloVDZXeW44Nm15dy1ETmFwTmdJY1dTMlBFaFo5dmlueXREM1R5dzYzMkNyd2tkLVA1bGdQN01JcDJpNlJjZmJCWXNFc3RqUHY4WUtja0hGUWg3cTE2eG5pbWI3NmFVRVhmVWl1NUNKSzItV3RZb3lHYlpxUGp3d2pkTDRz?oc=5",
+        "published": "2026-12-16T21:04:00Z"
       }
     ]
   },
