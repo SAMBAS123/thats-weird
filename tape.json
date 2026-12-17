@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T14:19:59Z",
+  "as_of": "2026-12-17T19:42:29Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 49,
+    "hits_7d": 53,
     "latest": [
       {
         "title": "Roblox Settlement: State Deals vs. Individual Case Value",
@@ -107,16 +107,16 @@
         "published": "2026-12-14T12:12:40Z"
       },
       {
-        "title": "Roblox’s child safety under scrutiny in Senate hearing",
-        "outlet": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JTkJ5ck5yYVQxdlB3bGljc3pEYjlGOWZhZE5POWxKZmItN0FfeFFQQWFmbmRfcUc0NWxHSmpZcnVDdGxNVjJvXy03TTRpUER4Y3oyNUR4NmdNd2RFdHJZ0gFcQVVfeXFMTlI0UkZGVURtby1TM3l1YzVBWVlnSEZiMGRybWc0d19MUm9Tcnh4QzNWZHo5VUFaYXFtSFZmTFhIYVJOU2RCQ3RfbmJXcXdJV1JCUDNGQnlLSHJsUGE?oc=5",
-        "published": "2026-12-15T02:02:25Z"
-      },
-      {
         "title": "Is Roblox Safe for Kids? Risks and Parental Controls",
         "outlet": "Consumer Notice",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FSXdVNDViS0xqVmkzbndjdlhVR1BRWWtrTS1wOS1wSW01ejY0VWJCVWNKaTFwcklfVEJCcXFabHhCa0tXcTJQU3BDUl9mbmRpaUREcm9yR0tlc05aUnEzTXVB?oc=5",
         "published": "2026-12-11T08:00:00Z"
+      },
+      {
+        "title": "Roblox’s child safety under scrutiny in Senate hearing",
+        "outlet": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JTkJ5ck5yYVQxdlB3bGljc3pEYjlGOWZhZE5POWxKZmItN0FfeFFQQWFmbmRfcUc0NWxHSmpZcnVDdGxNVjJvXy03TTRpUER4Y3oyNUR4NmdNd2RFdHJZ0gFcQVVfeXFMTlI0UkZGVURtby1TM3l1YzVBWVlnSEZiMGRybWc0d19MUm9Tcnh4QzNWZHo5VUFaYXFtSFZmTFhIYVJOU2RCQ3RfbmJXcXdJV1JCUDNGQnlLSHJsUGE?oc=5",
+        "published": "2026-12-15T02:02:25Z"
       },
       {
         "title": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county",
