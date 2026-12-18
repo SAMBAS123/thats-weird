@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T05:13:51Z",
+  "as_of": "2026-12-18T11:17:13Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,14 +74,8 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 51,
+    "hits_7d": 50,
     "latest": [
-      {
-        "title": "Roblox Settlement: State Deals vs. Individual Case Value",
-        "outlet": "Consumer Notice",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56d2s1LXBvcEFmanc1VnRaUW5idmxJOFVCcGwxMXUtVFo4cDM4RG1CQWZSRUZ0MHhBTjZrLXBHMGJUU1BiejhLX2tGNU1iSndUeVZSaU5CNlJPMUpEY0k5aWdaZTFDWVRJUVQzYTZ2b0c?oc=5",
-        "published": "2026-12-11T08:00:00Z"
-      },
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
         "outlet": "Lawsuit Information Center",
@@ -113,10 +107,16 @@
         "published": "2026-12-15T02:02:25Z"
       },
       {
-        "title": "Is Roblox Safe for Kids? Risks and Parental Controls",
+        "title": "Survey: More Than Half of Parents Believe AI Is Unsafe for Children",
         "outlet": "Consumer Notice",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FSXdVNDViS0xqVmkzbndjdlhVR1BRWWtrTS1wOS1wSW01ejY0VWJCVWNKaTFwcklfVEJCcXFabHhCa0tXcTJQU3BDUl9mbmRpaUREcm9yR0tlc05aUnEzTXVB?oc=5",
-        "published": "2026-12-11T08:00:00Z"
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44aXdjNEZTU2tvMlJaczNxQXJELU9rTEc1TWpxSGo0QUhoN1U4bFMxVVYyZ2s5U1NuMk1zZ0EzMkNRM280eFFwc2JxZGlDcHphX25KVkxIbEtvRHBCaHlPZE1NLWdNRnF0S2FGbXhzcThlMENzbUl4RTRB?oc=5",
+        "published": "2026-12-16T20:53:34Z"
+      },
+      {
+        "title": "A cyber danger minefield: Conversations to have with your child about staying safe online",
+        "outlet": "Ladue News",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOWd3TWZPRXdOamJPZ2FzQnZSNTJjY2pjTndJNENyTE1zaVdIYk5LSnZTWTJoX3p2R2MwZ2VLcHVsX3g2a3Zab21ER2hTMlVWczQ1azZONFl5TFBFRlp2ekozTEItNW03S3dXZkdVVTc0YVZoOUFnOW02MFNMNWZxM1AzanNBRzFJT1NtWUdzSHlKbW5aTjU1alNtUW0zRXhUMnl0dDhyNWpKTUluRVRfb3I4Z0dfbnVaVGlBLXFMb2lqZkJRWkY3UkhoVnpJcXhwc0VvVnBtdy0wc3F4bE8xZ29xd3lqVVAyVXpJQnNPZ1JnaEtmeFhEa3ZoSzh4SzJOb0dKY0pCSjNIVUt6?oc=5",
+        "published": "2026-12-16T13:00:00Z"
       },
       {
         "title": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county",
