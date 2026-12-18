@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T11:17:13Z",
+  "as_of": "2026-12-18T17:40:57Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 50,
+    "hits_7d": 53,
     "latest": [
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
@@ -95,16 +95,22 @@
         "published": "2026-12-14T15:00:00Z"
       },
       {
-        "title": "Roblox Child Sexual Abuse Lawsuits and Forced Arbitration",
-        "outlet": "The Legal Examiner",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3IxeUxmREJFMzRFRFZfNTF5elVUSGRVY3Jwd0hEdy01eHdhVWxkc0xmODJGMXhYeWppQkdTbTdVRkhQbElMcFJUTVMwbmgzeUFMVHVBMFVpSmJtenR5RjViemhVQl83MkZYUUVNVFc2X2drTUJ3bS1Ea2N1UzhnVE9zRTUwMFlpem9ETEYzaWd1Y1RSUmMxeWc4eDFBeVF3bENBaVc5ZjZHV2lOU1AzWmRNa3pyUQ?oc=5",
-        "published": "2026-12-14T12:12:40Z"
+        "title": "Roblox CEO Must Face Insider Trading Suit Over $800M in Stock Sales",
+        "outlet": "Law Commentary",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbklpZjd5TVZvYjltX00wVWNZMVJrdzlzWThxdFpFSG56VTk0MHg0aGhuVmdsV1B2QTctRzdobWZub3pCaEk1ZGtkejdicUVxNmxZSmUzeXZyY2lPY3B6Z0RfZWlnaDE1YXBtNHhkWXUzQlBZYjJUVWlaRXZvNVFuaFRURTJ1V21LbWhIOHduQVpUNWJYVC1tTkNjWjg5dw?oc=5",
+        "published": "2026-12-18T16:10:00Z"
       },
       {
         "title": "Roblox’s child safety under scrutiny in Senate hearing",
         "outlet": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JTkJ5ck5yYVQxdlB3bGljc3pEYjlGOWZhZE5POWxKZmItN0FfeFFQQWFmbmRfcUc0NWxHSmpZcnVDdGxNVjJvXy03TTRpUER4Y3oyNUR4NmdNd2RFdHJZ0gFcQVVfeXFMTlI0UkZGVURtby1TM3l1YzVBWVlnSEZiMGRybWc0d19MUm9Tcnh4QzNWZHo5VUFaYXFtSFZmTFhIYVJOU2RCQ3RfbmJXcXdJV1JCUDNGQnlLSHJsUGE?oc=5",
-        "published": "2026-12-15T02:02:25Z"
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91dVFmVm5EdkhrX0JxQlZoRXZOM29JWkFsdDVzQlJWZFZVSWZsNXFqWnJjQlFTbEVBTTZnbGhVcmtHVXVqZFlaOEJ1M3hQbXhyVzh2cTJwLThEWFZ0emNr0gFcQVVfeXFMTlI0UkZGVURtby1TM3l1YzVBWVlnSEZiMGRybWc0d19MUm9Tcnh4QzNWZHo5VUFaYXFtSFZmTFhIYVJOU2RCQ3RfbmJXcXdJV1JCUDNGQnlLSHJsUGE?oc=5",
+        "published": "2026-12-15T20:14:10Z"
+      },
+      {
+        "title": "Roblox Child Sexual Abuse Lawsuits and Forced Arbitration",
+        "outlet": "The Legal Examiner",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3IxeUxmREJFMzRFRFZfNTF5elVUSGRVY3Jwd0hEdy01eHdhVWxkc0xmODJGMXhYeWppQkdTbTdVRkhQbElMcFJUTVMwbmgzeUFMVHVBMFVpSmJtenR5RjViemhVQl83MkZYUUVNVFc2X2drTUJ3bS1Ea2N1UzhnVE9zRTUwMFlpem9ETEYzaWd1Y1RSUmMxeWc4eDFBeVF3bENBaVc5ZjZHV2lOU1AzWmRNa3pyUQ?oc=5",
+        "published": "2026-12-14T12:12:40Z"
       },
       {
         "title": "Survey: More Than Half of Parents Believe AI Is Unsafe for Children",
@@ -117,12 +123,6 @@
         "outlet": "Ladue News",
         "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOWd3TWZPRXdOamJPZ2FzQnZSNTJjY2pjTndJNENyTE1zaVdIYk5LSnZTWTJoX3p2R2MwZ2VLcHVsX3g2a3Zab21ER2hTMlVWczQ1azZONFl5TFBFRlp2ekozTEItNW03S3dXZkdVVTc0YVZoOUFnOW02MFNMNWZxM1AzanNBRzFJT1NtWUdzSHlKbW5aTjU1alNtUW0zRXhUMnl0dDhyNWpKTUluRVRfb3I4Z0dfbnVaVGlBLXFMb2lqZkJRWkY3UkhoVnpJcXhwc0VvVnBtdy0wc3F4bE8xZ29xd3lqVVAyVXpJQnNPZ1JnaEtmeFhEa3ZoSzh4SzJOb0dKY0pCSjNIVUt6?oc=5",
         "published": "2026-12-16T13:00:00Z"
-      },
-      {
-        "title": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county",
-        "outlet": "Miami Herald",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF0eTRqdlVJeExneXRRbVdVVm9GX0NUQTZtaEhRQmtDSlhiY25sd0wyTXJpRjhzNmt2b3FUS2RPdjBaZWN1SGMzZGVVNWdSMktlSFVMYW5uLTlYTHV2NzZNOTNDTmxiY3hpTjgzc2Y5d3J2dkMtdnpzQm16RVVCZ0VudllyOEV3WjBTVDZBREFzTnfSAZMBQVVfeXFMT2d2VjVJNTZ1OGwyUkdmTUloVDZXeW44Nm15dy1ETmFwTmdJY1dTMlBFaFo5dmlueXREM1R5dzYzMkNyd2tkLVA1bGdQN01JcDJpNlJjZmJCWXNFc3RqUHY4WUtja0hGUWg3cTE2eG5pbWI3NmFVRVhmVWl1NUNKSzItV3RZb3lHYlpxUGp3d2pkTDRz?oc=5",
-        "published": "2026-12-16T21:04:00Z"
       }
     ]
   },
