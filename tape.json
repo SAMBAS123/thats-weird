@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T21:54:51Z",
+  "as_of": "2026-12-19T01:14:59Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 56,
+    "hits_7d": 57,
     "latest": [
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
@@ -119,10 +119,10 @@
         "published": "2026-12-16T13:00:00Z"
       },
       {
-        "title": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county",
-        "outlet": "Miami Herald",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF0eTRqdlVJeExneXRRbVdVVm9GX0NUQTZtaEhRQmtDSlhiY25sd0wyTXJpRjhzNmt2b3FUS2RPdjBaZWN1SGMzZGVVNWdSMktlSFVMYW5uLTlYTHV2NzZNOTNDTmxiY3hpTjgzc2Y5d3J2dkMtdnpzQm16RVVCZ0VudllyOEV3WjBTVDZBREFzTnfSAZMBQVVfeXFMT2d2VjVJNTZ1OGwyUkdmTUloVDZXeW44Nm15dy1ETmFwTmdJY1dTMlBFaFo5dmlueXREM1R5dzYzMkNyd2tkLVA1bGdQN01JcDJpNlJjZmJCWXNFc3RqUHY4WUtja0hGUWg3cTE2eG5pbWI3NmFVRVhmVWl1NUNKSzItV3RZb3lHYlpxUGp3d2pkTDRz?oc=5",
-        "published": "2026-12-16T21:04:00Z"
+        "title": "Roblox Brass Face Investors' Insider Trading Claims In Del.",
+        "outlet": "Law360",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xbTdmS1Z2WDRjWWw1VmFSU0ptVEtyTGhYN2Z3eFkwTTlJeXhjb1pFQmVtZ2dCc2M2Umk4clhIXzhrTVZoVmhTMzZoQWJUbG40c0Q0eG9n0gFWQVVfeXFMTzFtN2ZLVnZYNGNZbDVWYVJTSm1US3JMaFg3Znd4WTBNOUl5eGNvWkVCZW1nZ0JzYzZSaThyWEhfOGtNVmhWaFMzNmhBYlRsbjRzRDR4b2c?oc=5",
+        "published": "2026-12-17T01:41:00Z"
       }
     ]
   },
