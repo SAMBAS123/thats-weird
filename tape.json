@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T16:58:28Z",
+  "as_of": "2026-12-19T20:14:07Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,8 +74,14 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 53,
+    "hits_7d": 55,
     "latest": [
+      {
+        "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
+        "outlet": "Consumer Notice",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VWnBoYVAwVVV1X1lCT1Z1NVlKLVdUcFA2Vjg0NHl2MHAzTDdwcnc2Z0NXUEd1UnRIa0wyRVIzQ3VkdnVSTnB4aW5ieDg3Q1B1djB2ci12VW1zMy1tLUgtZ0ln?oc=5",
+        "published": "2026-12-17T08:00:00Z"
+      },
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
         "outlet": "Lawsuit Information Center",
@@ -105,12 +111,6 @@
         "outlet": "The Legal Examiner",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3IxeUxmREJFMzRFRFZfNTF5elVUSGRVY3Jwd0hEdy01eHdhVWxkc0xmODJGMXhYeWppQkdTbTdVRkhQbElMcFJUTVMwbmgzeUFMVHVBMFVpSmJtenR5RjViemhVQl83MkZYUUVNVFc2X2drTUJ3bS1Ea2N1UzhnVE9zRTUwMFlpem9ETEYzaWd1Y1RSUmMxeWc4eDFBeVF3bENBaVc5ZjZHV2lOU1AzWmRNa3pyUQ?oc=5",
         "published": "2026-12-14T12:12:40Z"
-      },
-      {
-        "title": "Survey: More Than Half of Parents Believe AI Is Unsafe for Children",
-        "outlet": "Consumer Notice",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44aXdjNEZTU2tvMlJaczNxQXJELU9rTEc1TWpxSGo0QUhoN1U4bFMxVVYyZ2s5U1NuMk1zZ0EzMkNRM280eFFwc2JxZGlDcHphX25KVkxIbEtvRHBCaHlPZE1NLWdNRnF0S2FGbXhzcThlMENzbUl4RTRB?oc=5",
-        "published": "2026-12-16T20:53:34Z"
       },
       {
         "title": "Central Valley mother sues Discord, alleging online grooming led to child's sexual assault",
