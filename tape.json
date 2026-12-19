@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T01:14:59Z",
+  "as_of": "2026-12-19T06:11:59Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 57,
+    "hits_7d": 58,
     "latest": [
       {
         "title": "Roblox Child Sexual Abuse Lawsuit",
@@ -113,16 +113,16 @@
         "published": "2026-12-16T20:53:34Z"
       },
       {
-        "title": "A cyber danger minefield: Conversations to have with your child about staying safe online",
-        "outlet": "Ladue News",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOWd3TWZPRXdOamJPZ2FzQnZSNTJjY2pjTndJNENyTE1zaVdIYk5LSnZTWTJoX3p2R2MwZ2VLcHVsX3g2a3Zab21ER2hTMlVWczQ1azZONFl5TFBFRlp2ekozTEItNW03S3dXZkdVVTc0YVZoOUFnOW02MFNMNWZxM1AzanNBRzFJT1NtWUdzSHlKbW5aTjU1alNtUW0zRXhUMnl0dDhyNWpKTUluRVRfb3I4Z0dfbnVaVGlBLXFMb2lqZkJRWkY3UkhoVnpJcXhwc0VvVnBtdy0wc3F4bE8xZ29xd3lqVVAyVXpJQnNPZ1JnaEtmeFhEa3ZoSzh4SzJOb0dKY0pCSjNIVUt6?oc=5",
-        "published": "2026-12-16T13:00:00Z"
+        "title": "Central Valley mother sues Discord, alleging online grooming led to child's sexual assault",
+        "outlet": "23ABC News Bakersfield",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMngzYWp5d1lEb2djU1BPcS03U0FqaEhRdmxhVV81N3lvWmVtWmUzQUZZdFB5akxGMEVkZFVKdGIteDRYenVCRXYyd3JLZE81c2dWdzR6bEx1dGZKTWFzeWI3TjFaSVRDNnFtcnZxVkdSLWgwUmJYQ3JPbWFwQUliX0VvMGJiOTk2SmRDTFl4YkZUQmNVcXNwX2JXcTZ5eXdNLU42ck1BU2xqNTB1TEpQMVpBYjRqcWNUcTNYNVJTb3NaQ1dWSmN4cENVelhBNjlOUUgwTXl6Ri1sS3lyOEZSMk8tNzVGQQ?oc=5",
+        "published": "2026-12-19T00:38:55Z"
       },
       {
-        "title": "Roblox Brass Face Investors' Insider Trading Claims In Del.",
-        "outlet": "Law360",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xbTdmS1Z2WDRjWWw1VmFSU0ptVEtyTGhYN2Z3eFkwTTlJeXhjb1pFQmVtZ2dCc2M2Umk4clhIXzhrTVZoVmhTMzZoQWJUbG40c0Q0eG9n0gFWQVVfeXFMTzFtN2ZLVnZYNGNZbDVWYVJTSm1US3JMaFg3Znd4WTBNOUl5eGNvWkVCZW1nZ0JzYzZSaThyWEhfOGtNVmhWaFMzNmhBYlRsbjRzRDR4b2c?oc=5",
-        "published": "2026-12-17T01:41:00Z"
+        "title": "A cyber danger minefield: Conversations to have with your child about staying safe online",
+        "outlet": "Ladue News",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS3FoSEZKYnQtSm9PTzlEUjQwV1N4QU5XVEJxRTAtZ0s2aVJkaUtWZmt0RXpmNmlFVDBTLW0zOFc3UjJ5bV9WUmxpdW01NHd3MDVfQkJXT2Y5MV9WaVN2N1p1Wk5OWjVHM01pdUFsdWo3ZGdaMXNoYjhFU3RtNGUyQXZNaDJKSkJ4WGJLYURoSk9vQk5CQkotX2JPLVRuTFRvWTF5MjQ0cWNfOW5QTGdXV20xS0htV05CczBHbjE2bmJFWFhRdGVUS1RUMTY1cFVOajhFdnUwMUd5eS1LVWdwcWp2RkZJUHBSV3NOUWw2cUE?oc=5",
+        "published": "2026-12-15T17:27:00Z"
       }
     ]
   },
