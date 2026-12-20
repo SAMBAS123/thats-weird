@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20T14:29:09Z",
+  "as_of": "2026-12-20T19:17:40Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 59,
+    "hits_7d": 57,
     "latest": [
       {
         "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
@@ -89,16 +89,16 @@
         "published": "2026-12-16T17:56:44Z"
       },
       {
-        "title": "Lawsuit Alleges Online Video Games Were Intentionally Designed to Addict Children",
-        "outlet": "AboutLawsuits.com",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUZSemNJZ0hqVXMxamxvYm9JcFJrcFVfblhNYldzMkNDTG1ad3I0ZWl3cFRxbzQ1VnFBaUU3aC12ekxxelk0M0RZSFZ5QlRHT1lUbzk5N2lLaXIwTGwyYVlteTBKX2pkalJNN3d5QTE2TkQxc3h6U2ZyQ2FOSEMtbU1pLUlCVGhuUFZrMmJvZTd6RnprTkpOYnBsOFpycWFm?oc=5",
-        "published": "2026-12-14T15:00:00Z"
-      },
-      {
         "title": "Roblox CEO Must Face Insider Trading Suit Over $800M in Stock Sales",
         "outlet": "Law Commentary",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbklpZjd5TVZvYjltX00wVWNZMVJrdzlzWThxdFpFSG56VTk0MHg0aGhuVmdsV1B2QTctRzdobWZub3pCaEk1ZGtkejdicUVxNmxZSmUzeXZyY2lPY3B6Z0RfZWlnaDE1YXBtNHhkWXUzQlBZYjJUVWlaRXZvNVFuaFRURTJ1V21LbWhIOHduQVpUNWJYVC1tTkNjWjg5dw?oc=5",
         "published": "2026-12-18T16:10:00Z"
+      },
+      {
+        "title": "Lawsuit Alleges Online Video Games Were Intentionally Designed to Addict Children",
+        "outlet": "AboutLawsuits.com",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUZSemNJZ0hqVXMxamxvYm9JcFJrcFVfblhNYldzMkNDTG1ad3I0ZWl3cFRxbzQ1VnFBaUU3aC12ekxxelk0M0RZSFZ5QlRHT1lUbzk5N2lLaXIwTGwyYVlteTBKX2pkalJNN3d5QTE2TkQxc3h6U2ZyQ2FOSEMtbU1pLUlCVGhuUFZrMmJvZTd6RnprTkpOYnBsOFpycWFm?oc=5",
+        "published": "2026-12-14T15:00:00Z"
       },
       {
         "title": "Roblox’s child safety under scrutiny in Senate hearing",
