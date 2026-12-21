@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T15:03:59Z",
+  "as_of": "2026-12-21T22:35:43Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 58,
+    "hits_7d": 50,
     "latest": [
       {
         "title": "Roblox Lawsuit December 2026: MDL Status, Settlements & Claims",
@@ -83,16 +83,28 @@
         "published": "2026-12-17T08:00:00Z"
       },
       {
+        "title": "Roblox CEO Must Face Insider Trading Suit Over $800M in Stock Sales",
+        "outlet": "Law Commentary",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbklpZjd5TVZvYjltX00wVWNZMVJrdzlzWThxdFpFSG56VTk0MHg0aGhuVmdsV1B2QTctRzdobWZub3pCaEk1ZGtkejdicUVxNmxZSmUzeXZyY2lPY3B6Z0RfZWlnaDE1YXBtNHhkWXUzQlBZYjJUVWlaRXZvNVFuaFRURTJ1V21LbWhIOHduQVpUNWJYVC1tTkNjWjg5dw?oc=5",
+        "published": "2026-12-18T16:10:00Z"
+      },
+      {
         "title": "Roblox Child Sexual Abuse Lawsuit",
         "outlet": "Lawsuit Information Center",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
         "published": "2026-12-16T17:56:44Z"
       },
       {
-        "title": "Roblox CEO Must Face Insider Trading Suit Over $800M in Stock Sales",
-        "outlet": "Law Commentary",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbklpZjd5TVZvYjltX00wVWNZMVJrdzlzWThxdFpFSG56VTk0MHg0aGhuVmdsV1B2QTctRzdobWZub3pCaEk1ZGtkejdicUVxNmxZSmUzeXZyY2lPY3B6Z0RfZWlnaDE1YXBtNHhkWXUzQlBZYjJUVWlaRXZvNVFuaFRURTJ1V21LbWhIOHduQVpUNWJYVC1tTkNjWjg5dw?oc=5",
-        "published": "2026-12-18T16:10:00Z"
+        "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\"",
+        "outlet": "CBS News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOW1jLXdhU1l0ZUFtTlBZZDROaWVvckhaQ0FoM1VyNlprWUhjWVk1NDRoVEpDZENlMVJBMUJobzdjV1pYQXhPRnk3RWxvbGtUMG9tajVxMUdYd1ZZQ05vRnR6MWM0d0txUjlxeWRndjA4ZXN5ZFZRb0x3WUJqRnltQS13bG0?oc=5",
+        "published": "2026-12-21T17:29:04Z"
+      },
+      {
+        "title": "FTC suing Roblox for misleading parents on child safety",
+        "outlet": "NBC News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkczeGc2Xy13Mk9xY0JPZ3JxZHUwM0dQUTVaSTc3dk8xSVhLdGJEbEJiUkpDZFlHcUJWWnlZak5vX1ZWbTB1eDhFWDZ0eVRUVFdzRm0xMFFkWl92UzgxUVdONnUxX1RZclVkUm5WR3RnWUI0NmtTX01qQkQ5WlVxMzJFa1YwZDBtb0FGNnU5cnVNblpvV0lrWVZHWG82ZDQ?oc=5",
+        "published": "2026-12-21T21:26:29Z"
       },
       {
         "title": "Sheriff: Roblox, Snapchat, grooming led to kidnapping of Florida sisters by Nebraska man",
@@ -111,18 +123,6 @@
         "outlet": "23ABC News Bakersfield",
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMngzYWp5d1lEb2djU1BPcS03U0FqaEhRdmxhVV81N3lvWmVtWmUzQUZZdFB5akxGMEVkZFVKdGIteDRYenVCRXYyd3JLZE81c2dWdzR6bEx1dGZKTWFzeWI3TjFaSVRDNnFtcnZxVkdSLWgwUmJYQ3JPbWFwQUliX0VvMGJiOTk2SmRDTFl4YkZUQmNVcXNwX2JXcTZ5eXdNLU42ck1BU2xqNTB1TEpQMVpBYjRqcWNUcTNYNVJTb3NaQ1dWSmN4cENVelhBNjlOUUgwTXl6Ri1sS3lyOEZSMk8tNzVGQQ?oc=5",
         "published": "2026-12-19T01:00:00Z"
-      },
-      {
-        "title": "Roblox purchases $10M class action settlement",
-        "outlet": "Top Class Actions",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQME81c0hLQ1VXZEhncU5rb2gtSFEyeVN4UkxlSkZOWnhISGhjODE0MGJWYmpPQUxqX0xfNDZ1YzJSdzJRa212dTNfNUVoSm5XMzJTc1hWY0ROZkRoaktBMHo2OFF3NEVjMndDNDhPV0VHMmdJeDA2VDhTMUljcExiNnlOdnlrcUh4VnItN1JtOHlsb3VXeFQtc2Nhb015QWtYMXZCeVJCRFhpSnFIYkxVSERR?oc=5",
-        "published": "2026-12-18T18:00:00Z"
-      },
-      {
-        "title": "A cyber danger minefield: Conversations to have with your child about staying safe online",
-        "outlet": "Ladue News",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS3FoSEZKYnQtSm9PTzlEUjQwV1N4QU5XVEJxRTAtZ0s2aVJkaUtWZmt0RXpmNmlFVDBTLW0zOFc3UjJ5bV9WUmxpdW01NHd3MDVfQkJXT2Y5MV9WaVN2N1p1Wk5OWjVHM01pdUFsdWo3ZGdaMXNoYjhFU3RtNGUyQXZNaDJKSkJ4WGJLYURoSk9vQk5CQkotX2JPLVRuTFRvWTF5MjQ0cWNfOW5QTGdXV20xS0htV05CczBHbjE2bmJFWFhRdGVUS1RUMTY1cFVOajhFdnUwMUd5eS1LVWdwcWp2RkZJUHBSV3NOUWw2cUE?oc=5",
-        "published": "2026-12-15T17:27:00Z"
       }
     ]
   },
