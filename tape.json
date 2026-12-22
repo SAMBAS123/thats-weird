@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T19:15:51Z",
+  "as_of": "2026-12-22T23:50:14Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,13 +74,25 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 58,
+    "hits_7d": 79,
     "latest": [
       {
         "title": "FTC sues Roblox, CEO over child safety and privacy",
         "outlet": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
         "published": "2026-12-22T00:57:39Z"
+      },
+      {
+        "title": "FTC claims in lawsuit Roblox endangers children",
+        "outlet": "Courthouse News",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjFEemIyM2VPcjlSdmhHMUhPSURPVU9YRjNnVlpibFJ3a3N5ZXo4aDctR0FXU0VPNURYcGtvMkE5ZEdOblpMcmVaek5zTzBtUDIwXzZ1Y3RhMjlNbVFXbkJtUWhpWEY4ZmNvaDc3ckNGM3ZHUEZfOElMRHQ2aWFITERCTXlfQQ?oc=5",
+        "published": "2026-12-22T20:48:45Z"
+      },
+      {
+        "title": "FTC, Utah, Pennsylvania file child safety lawsuit against Roblox",
+        "outlet": "The Hill",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDc0dEFYbHZtQy1xc3EwZmxuNS1SMlJVdDlzYVg3MW5KUzcyVTJMcktXWFV3c2JfNi1xOHU4WVhUamJsdDVFOXlfZEVGa2hCS2w0a2Y3ZVpCMXJZSG1CdkE4clJfNmlLdE0yLTdwdEJVWGlWbUtiLUFoeTNxaEp4SzVtbFFBZWJQNVYyNDlFQXlWUWNIYXdMcWVWcThEd9IBowFBVV95cUxQek9hX2dlYW1USEFVbVhfdDZoUGR3MjBMSXoxei13eUx6NEdkU0lBSzF0UXdCTV9YQ3ZqYXVIVE1XSUJmakt3RHROYlJYYl9nY2NZT3lrTEx6MU5KLVpxREpDX3dGeHpBT1Y3MFZKN0pSX3I5RHVVWk16QmZLWlZ2NEttWXh1OTZkLU53TG1QTXRqR0xSdHY3ZUxtdWFsdVp4MHVN?oc=5",
+        "published": "2026-12-22T17:37:00Z"
       },
       {
         "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
@@ -95,34 +107,22 @@
         "published": "2026-12-21T21:26:29Z"
       },
       {
-        "title": "Utah joins federal lawsuit against Roblox over concerns about child safety, alleges platform misled parents",
-        "outlet": "ABC4 Utah",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44ZjFQTFFFbXJuRnJUOVhxMnY5MVVUYXlwRURWbjF5MkJzRUstVTA5UFdvdW1XVFE3d3o4ZEpWcmNpbTBMeTFOcTdBMXdCRzl6eUU3bzhhVVp1VGdMeXk1SjMtNFRjN0F1R0ZGaW1yUzVZLUEyakxIWNIBfkFVX3lxTE8zOFNNbGZEUnpCLU82V1JDVzZwQmhqZkhZYXlyVEItUlNIOElWaVBsQlM1b2NQVkNJdUJWUE92bHM0ZzF3WEk5VEpyTjZteHF0Z25Lc0V5cVk4TlZsWGtlc1QwRjZZeDBMSXNseC1VajBQeTE1M0MwVk1VX1RkZw?oc=5",
-        "published": "2026-12-22T16:11:46Z"
+        "title": "FTC sues Roblox, alleging it misled parents on child safety - ABC News",
+        "outlet": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaW5SZ0Z2LTZ2SFc0OTBsZXRaQVZDTE8xcDhBTVJvUC0zMkJtV2hmcldPWHpuaXZVU0VzdVZ4UEdKTWIyR1pfUU9sQWlPZGIyZTVLY2xkYm5NSklsNk9UaHBfSWxoU1AzTEhCT0FETVQ4UW1aeW9FaFYtc19aMTM1ZGpaQjlqbVdybWdfV9IBkgFBVV95cUxOaXUzbE11NmhoWW8wWVNlVGNobGt2R3E4YTZGV2YzeDlWNmFFRkw5bkUyYkg4b2RjcTNvUGdHZVFWLS1jWEZHcjA3dzNHaWc2YUtpSDRIMnVtMUJWdEpIT1ZrUGk5bk9SWHlGY0ZmT1RsclRXUnB5MF9PY2dKOUNzcmh3OEdndUJGYWVwZ3pUYUlXUQ?oc=5",
+        "published": "2026-12-22T18:58:06Z"
       },
       {
-        "title": "Child exploitation lawsuit filed against Roblox, Snapchat after North Texas girl reportedly targeted by predator",
-        "outlet": "WFAA",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVEt2bjhVZHhsS25NU1BFNHc0NFJSaU9lN09Lcm50anFpWDFYdmoxNHBYQm9VMjBaYWc3ZXlPQWNuaXhjV2Z5MnRtSWE3Z0oxWEVxZk4xSEVWazBRVVkxSHNFUkJmMFQtMnI5T1g0UVJjdjRkdnlPWFgtV2pONTlQRHJBV2FsV3gzdExBbF91TUpoaEtSeHo1QW5neXBSdXFqNVhOaVdZczJSOVBhb1JfczFKOXh3M1BUdFdlaVBQcktJY1ZDczNIWGFFZk9Hamhqa3NLTG9SZUluMWx1d3FKZDBwN21oWFo5d3ZNaUZpaWdsM09PTG9KTjUxQmRXdFBqa25INXV3?oc=5",
-        "published": "2026-12-22T06:43:05Z"
+        "title": "Federal government joins states for first time in lawsuit against Roblox",
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkhNSGl1MjRURkZnV0VMbGJFNFA4bnMyeFMtcU1fU09DQWJHU1l4VjFJUDZaajh3RTVCVmExTG9yTjk1S0s4WXlDTDItbXBsb1lsVERDNkQydmN4OF9lamVrM0VJdzNFb3VKbTdHbGY4Y2xsSEx0bWlKbXlFRmFmUGxXVTdfcW5iV0RSWWlBby1YblNTV0pPZHlWdTVvZw?oc=5",
+        "published": "2026-12-22T19:33:00Z"
       },
       {
-        "title": "Roblox CEO Must Face Insider Trading Suit Over $800M in Stock Sales",
-        "outlet": "Law Commentary",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbklpZjd5TVZvYjltX00wVWNZMVJrdzlzWThxdFpFSG56VTk0MHg0aGhuVmdsV1B2QTctRzdobWZub3pCaEk1ZGtkejdicUVxNmxZSmUzeXZyY2lPY3B6Z0RfZWlnaDE1YXBtNHhkWXUzQlBZYjJUVWlaRXZvNVFuaFRURTJ1V21LbWhIOHduQVpUNWJYVC1tTkNjWjg5dw?oc=5",
-        "published": "2026-12-18T16:10:00Z"
-      },
-      {
-        "title": "Pa joins lawsuit against Roblox for allegedly failing to protect young users from predators",
-        "outlet": "FOX43",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN1ZNVTRvQVJyUWQ2WVg3dkVEalVjaVJHZjJIMklCRzJacl9DZHBDZVp0alFiQ0tscHdUblg3X3NMVUJVZmlzZHlNU3FQbHlfMzJUTWtKVmdPM1BsSThIVTlVaWFHWnpqTU5fYWhFNmN6MWdldkV1SnVrNGVHZGZfRjQyVHdJOEFhMHNnR0RLS2ppWVFEdEFmeE4yMmU5bF9GVGtNdE9sN0Q5OFRuTjdtR1k5N1U2TE9MNC1teFZZTVVIOU5lNkQ2Qmh3c1JsbG5QS0Nyak5PZUQwRHpQVjR0azg3V0Y4RnMzQnBURzVVWGNsMkxaSVA1UllVYTVXTEFvX0h6OE9lanc?oc=5",
-        "published": "2026-12-22T16:49:00Z"
-      },
-      {
-        "title": "Pa. joins lawsuit accusing Roblox of failing to protect children",
-        "outlet": "PennLive.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2VjRWtCZ2pyd1RxazhwZnZmeGNfZ3BmLXBuSHcyVlFyZnJ0bl9JTk9aT3R1cGZESWVLdVVheHJfRTNrd19zOFYxbjd2Q2hPNDJfOHJQZ29hMVFNY3R3VGloYUk2NnZ0ZXRMQThPYmtnRnlwM3FfS3UtVWpWM0JsVm1KVUZVNExGYzFXenRyUUVlYUxoQUhjMHBJUmxNa0x5X1hKYWRxSWJkdw?oc=5",
-        "published": "2026-12-22T15:31:00Z"
+        "title": "Roblox Stock Falls on FTC Lawsuit. Why Growth Is at Risk.",
+        "outlet": "Barron's",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTBFN0R4YVVab1ZDN2E4QTRGUW5hSTN5OVJjcFhWQ0NHQl9CcjJiUndCcmx0bU5zRW9yd3BucHR1UE13aGVVb2xVRWpfM1JxbC1rM0dkVUplazM0Ti1jVWFBcWlkMktBSng4b1ZyTDNuRGRFYklBN2pGRTM1TVB0OThpUEM?oc=5",
+        "published": "2026-12-22T20:34:00Z"
       }
     ]
   },
@@ -171,6 +171,6 @@
     }
   ],
   "errors": [
-    "courtlistener: The read operation timed out"
+    "courtlistener: HTTP Error 401: Unauthorized"
   ]
 }
