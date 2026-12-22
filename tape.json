@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T03:53:33Z",
+  "as_of": "2026-12-22T11:29:46Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,8 +74,14 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 25,
+    "hits_7d": 23,
     "latest": [
+      {
+        "title": "FTC sues Roblox, CEO over child safety and privacy",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
+        "published": "2026-12-22T00:57:39Z"
+      },
       {
         "title": "FTC suing Roblox for misleading parents on child safety",
         "outlet": "NBC News",
@@ -83,10 +89,10 @@
         "published": "2026-12-21T21:26:29Z"
       },
       {
-        "title": "FTC sues Roblox, CEO over child safety and privacy",
-        "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
-        "published": "2026-12-22T00:57:39Z"
+        "title": "Child exploitation lawsuit filed against Roblox, Snapchat after North Texas girl reportedly targeted by predator",
+        "outlet": "WFAA",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVEt2bjhVZHhsS25NU1BFNHc0NFJSaU9lN09Lcm50anFpWDFYdmoxNHBYQm9VMjBaYWc3ZXlPQWNuaXhjV2Z5MnRtSWE3Z0oxWEVxZk4xSEVWazBRVVkxSHNFUkJmMFQtMnI5T1g0UVJjdjRkdnlPWFgtV2pONTlQRHJBV2FsV3gzdExBbF91TUpoaEtSeHo1QW5neXBSdXFqNVhOaVdZczJSOVBhb1JfczFKOXh3M1BUdFdlaVBQcktJY1ZDczNIWGFFZk9Hamhqa3NLTG9SZUluMWx1d3FKZDBwN21oWFo5d3ZNaUZpaWdsM09PTG9KTjUxQmRXdFBqa25INXV3?oc=5",
+        "published": "2026-12-22T06:43:05Z"
       },
       {
         "title": "Roblox CEO Must Face Insider Trading Suit Over $800M in Stock Sales",
@@ -110,19 +116,13 @@
         "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\"",
         "outlet": "CBS News",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOW1jLXdhU1l0ZUFtTlBZZDROaWVvckhaQ0FoM1VyNlprWUhjWVk1NDRoVEpDZENlMVJBMUJobzdjV1pYQXhPRnk3RWxvbGtUMG9tajVxMUdYd1ZZQ05vRnR6MWM0d0txUjlxeWRndjA4ZXN5ZFZRb0x3WUJqRnltQS13bG0?oc=5",
-        "published": "2026-12-22T02:47:53Z"
+        "published": "2026-12-21T17:29:04Z"
       },
       {
         "title": "FTC Accuses Roblox Of Making Misleading Safety Claims To Appeal To Kids And Their Parents",
         "outlet": "Engadget",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lM3hxS0xVRzEtU0M2Z1YxLVZ1WmJuY29SWTA2MmFuZ2RMS20wck5YZG1xR1ZpdFgzWS1oTGVXMi1wLV9leWMxX1VvaGEtMmNJZUp6Q3B3eGQ2d2N5dlg4endB?oc=5",
         "published": "2026-12-22T03:11:00Z"
-      },
-      {
-        "title": "Sheriff: Roblox, Snapchat, grooming led to kidnapping of Florida sisters by Nebraska man",
-        "outlet": "WPEC",
-        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORmY5RHYybnF0Z0xKa1g3eF9QeEs0cFVUU19wNTZlU2RNWUk3aEE4ZktoWWlFWWVzbVNTSHpWZzB0RHNpQldhZ1J5ZlVZVUl5RElkaVppWEladUZhRXZYQUpZRkZJdFdTTGc1U2ViUG1DV0pHNFdxTE5MVGZsTDNYem9wYjNCZ21KUDAtb2d6Z19hQXVwcUthTDVOUEp3bWxic2tnZWZVTDhJMXE5TUlTcHE4MkJRRzBYUDlDeV9jQTNTQnRjNHNmeHQ2Nm5iMGl6ZkU3ZldQUkZYUFlTazlaQ0oxXzRGa2NxaUhLMjBGMnBMaHBfVU5LaTVDUTFjQTRrSDVpVzY0anQ0WnVadXFERmRLd3VFZ0hhdnlfclFEd1Vodl81MVdiT0tDU01GUGlsMEp3MDZNZ1pqNFZ4SUE?oc=5",
-        "published": "2026-12-20T23:32:18Z"
       }
     ]
   },
