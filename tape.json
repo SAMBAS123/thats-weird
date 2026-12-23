@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T23:50:14Z",
+  "as_of": "2026-12-23T05:54:49Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,19 +74,13 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 79,
+    "hits_7d": 87,
     "latest": [
       {
-        "title": "FTC sues Roblox, CEO over child safety and privacy",
-        "outlet": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
-        "published": "2026-12-22T00:57:39Z"
-      },
-      {
-        "title": "FTC claims in lawsuit Roblox endangers children",
-        "outlet": "Courthouse News",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjFEemIyM2VPcjlSdmhHMUhPSURPVU9YRjNnVlpibFJ3a3N5ZXo4aDctR0FXU0VPNURYcGtvMkE5ZEdOblpMcmVaek5zTzBtUDIwXzZ1Y3RhMjlNbVFXbkJtUWhpWEY4ZmNvaDc3ckNGM3ZHUEZfOElMRHQ2aWFITERCTXlfQQ?oc=5",
-        "published": "2026-12-22T20:48:45Z"
+        "title": "Federal government joins states for first time in lawsuit against Roblox",
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkhNSGl1MjRURkZnV0VMbGJFNFA4bnMyeFMtcU1fU09DQWJHU1l4VjFJUDZaajh3RTVCVmExTG9yTjk1S0s4WXlDTDItbXBsb1lsVERDNkQydmN4OF9lamVrM0VJdzNFb3VKbTdHbGY4Y2xsSEx0bWlKbXlFRmFmUGxXVTdfcW5iV0RSWWlBby1YblNTV0pPZHlWdTVvZw?oc=5",
+        "published": "2026-12-22T19:33:00Z"
       },
       {
         "title": "FTC, Utah, Pennsylvania file child safety lawsuit against Roblox",
@@ -95,10 +89,16 @@
         "published": "2026-12-22T17:37:00Z"
       },
       {
-        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-        "outlet": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdWFSV3NjZlVieDROMmhBOVpNTjRIWWFtODlERzhsc0RRaUxYcVBNZTR6UXZXZ1NGTGNtRVp0QlRpRDh6NFo0WVpZcFhMdHFPeXZXV1VLa1pzYTg?oc=5",
-        "published": "2026-12-22T11:56:42Z"
+        "title": "FTC claims in lawsuit Roblox endangers children",
+        "outlet": "Courthouse News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGpybzhncXNiWFlYVWs0c3RSeEZ4dDBJZzFHSlpOemtoSW5sVFdneGYxYzVjbVUzYUpXY1NRRkR5Q1JaY0ozS3BfdVYzM1lqbzFpc0Z0cXAxQURybUpQWElpRkhxdkFGaVVMeFhTdm8zWlZrSk9mVjBoSjFjNW9HRUcxa00?oc=5",
+        "published": "2026-12-22T20:54:47Z"
+      },
+      {
+        "title": "FTC sues Roblox, CEO over child safety and privacy",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
+        "published": "2026-12-21T21:13:00Z"
       },
       {
         "title": "FTC suing Roblox for misleading parents on child safety",
@@ -107,22 +107,22 @@
         "published": "2026-12-21T21:26:29Z"
       },
       {
+        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdWFSV3NjZlVieDROMmhBOVpNTjRIWWFtODlERzhsc0RRaUxYcVBNZTR6UXZXZ1NGTGNtRVp0QlRpRDh6NFo0WVpZcFhMdHFPeXZXV1VLa1pzYTg?oc=5",
+        "published": "2026-12-22T11:56:42Z"
+      },
+      {
         "title": "FTC sues Roblox, alleging it misled parents on child safety - ABC News",
         "outlet": "Breaking News, Latest News and Videos",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaW5SZ0Z2LTZ2SFc0OTBsZXRaQVZDTE8xcDhBTVJvUC0zMkJtV2hmcldPWHpuaXZVU0VzdVZ4UEdKTWIyR1pfUU9sQWlPZGIyZTVLY2xkYm5NSklsNk9UaHBfSWxoU1AzTEhCT0FETVQ4UW1aeW9FaFYtc19aMTM1ZGpaQjlqbVdybWdfV9IBkgFBVV95cUxOaXUzbE11NmhoWW8wWVNlVGNobGt2R3E4YTZGV2YzeDlWNmFFRkw5bkUyYkg4b2RjcTNvUGdHZVFWLS1jWEZHcjA3dzNHaWc2YUtpSDRIMnVtMUJWdEpIT1ZrUGk5bk9SWHlGY0ZmT1RsclRXUnB5MF9PY2dKOUNzcmh3OEdndUJGYWVwZ3pUYUlXUQ?oc=5",
         "published": "2026-12-22T18:58:06Z"
       },
       {
-        "title": "Federal government joins states for first time in lawsuit against Roblox",
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkhNSGl1MjRURkZnV0VMbGJFNFA4bnMyeFMtcU1fU09DQWJHU1l4VjFJUDZaajh3RTVCVmExTG9yTjk1S0s4WXlDTDItbXBsb1lsVERDNkQydmN4OF9lamVrM0VJdzNFb3VKbTdHbGY4Y2xsSEx0bWlKbXlFRmFmUGxXVTdfcW5iV0RSWWlBby1YblNTV0pPZHlWdTVvZw?oc=5",
-        "published": "2026-12-22T19:33:00Z"
-      },
-      {
-        "title": "Roblox Stock Falls on FTC Lawsuit. Why Growth Is at Risk.",
-        "outlet": "Barron's",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTBFN0R4YVVab1ZDN2E4QTRGUW5hSTN5OVJjcFhWQ0NHQl9CcjJiUndCcmx0bU5zRW9yd3BucHR1UE13aGVVb2xVRWpfM1JxbC1rM0dkVUplazM0Ti1jVWFBcWlkMktBSng4b1ZyTDNuRGRFYklBN2pGRTM1TVB0OThpUEM?oc=5",
-        "published": "2026-12-22T20:34:00Z"
+        "title": "Pennsylvania joins lawsuit accusing Roblox of failing to protect children from predators",
+        "outlet": "WTAJ",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXJ1RDVSTmJGQzZGYVpTY01jVU5FNDhkTlFpSnk2cWpKY3JzUEFsMW1OWkZ0ellfcmRmM1JCUFEweG1tNEgybjhva1NRMmNBZXEtaUZBUEhHd2kxZFMtUmNQclpGT0pVQkhwaWhfUEx2Y21UYS16ZV84SDU1TnptZklBVWVnR2tkRUZFcUcwUVVCQjBxS3JncjA5YUZwRXg4ME9wMFJWaTlWcGQ4VkpIYWk5XzhoWHRiMFhTMDFuSWN3bDRkenpVT9IBzgFBVV95cUxOb2QyUjR3bUpxbnlaMHlabVFPZUFHLTNLbWo4RENzZHBEUVNqbHVyVE5sUGhHVG8teEFXdG4tcHVxM3BuNDFwSFltTldvSHl2UUptQlZoT2laM2pVeDU4OTJsQkcxNUozMUowQ1NDOUZibmVSZXdFdW42cS1JMkxwX3lYMGFGNnpJbXBpZy11dE1sTDJRTDJVZWwySmx2S1NiUGxaOS1HNTNfbHpWMUdXdUEtY2dHYW5PV25UN1pIeERYdEdvcWlxa2FtQmFLZw?oc=5",
+        "published": "2026-12-22T19:37:16Z"
       }
     ]
   },
