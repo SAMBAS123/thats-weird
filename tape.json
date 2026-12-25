@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T19:47:53Z",
+  "as_of": "2026-12-25T23:57:03Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -95,16 +95,22 @@
         "published": "2026-12-22T08:00:00Z"
       },
       {
+        "title": "FTC claims in lawsuit Roblox endangers children",
+        "outlet": "Courthouse News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGpybzhncXNiWFlYVWs0c3RSeEZ4dDBJZzFHSlpOemtoSW5sVFdneGYxYzVjbVUzYUpXY1NRRkR5Q1JaY0ozS3BfdVYzM1lqbzFpc0Z0cXAxQURybUpQWElpRkhxdkFGaVVMeFhTdm8zWlZrSk9mVjBoSjFjNW9HRUcxa00?oc=5",
+        "published": "2026-12-21T08:00:00Z"
+      },
+      {
         "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
         "outlet": "TechCrunch",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0FiMFZDZ1FBM1Z5dzJEYlBDQXhOd2ZibU5pQ0V2MGVfR3l4MC1BNGR3Yl9sZTRxSXZ6ZGdTcnVfMHFnTUtHUldZUktRSk9DNlVJQ2lsOVNBYjhxdDZEMjFTZXp2cVZwRXJiOE1aLXc0UUFTeXRCYUEyb1Q0T1ZQRm9DMUUxd2FFNDF3UVYyQVFvN28?oc=5",
         "published": "2026-12-24T15:40:17Z"
       },
       {
-        "title": "FTC claims in lawsuit Roblox endangers children",
-        "outlet": "Courthouse News",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGpybzhncXNiWFlYVWs0c3RSeEZ4dDBJZzFHSlpOemtoSW5sVFdneGYxYzVjbVUzYUpXY1NRRkR5Q1JaY0ozS3BfdVYzM1lqbzFpc0Z0cXAxQURybUpQWElpRkhxdkFGaVVMeFhTdm8zWlZrSk9mVjBoSjFjNW9HRUcxa00?oc=5",
-        "published": "2026-12-21T08:00:00Z"
+        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdWFSV3NjZlVieDROMmhBOVpNTjRIWWFtODlERzhsc0RRaUxYcVBNZTR6UXZXZ1NGTGNtRVp0QlRpRDh6NFo0WVpZcFhMdHFPeXZXV1VLa1pzYTg?oc=5",
+        "published": "2026-12-22T11:56:42Z"
       },
       {
         "title": "FTC sues Roblox, alleging it misled parents on child safety - ABC News",
@@ -117,12 +123,6 @@
         "outlet": "NBC News",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkczeGc2Xy13Mk9xY0JPZ3JxZHUwM0dQUTVaSTc3dk8xSVhLdGJEbEJiUkpDZFlHcUJWWnlZak5vX1ZWbTB1eDhFWDZ0eVRUVFdzRm0xMFFkWl92UzgxUVdONnUxX1RZclVkUm5WR3RnWUI0NmtTX01qQkQ5WlVxMzJFa1YwZDBtb0FGNnU5cnVNblpvV0lrWVZHWG82ZDQ?oc=5",
         "published": "2026-12-21T21:26:29Z"
-      },
-      {
-        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-        "outlet": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdWFSV3NjZlVieDROMmhBOVpNTjRIWWFtODlERzhsc0RRaUxYcVBNZTR6UXZXZ1NGTGNtRVp0QlRpRDh6NFo0WVpZcFhMdHFPeXZXV1VLa1pzYTg?oc=5",
-        "published": "2026-12-22T11:56:42Z"
       }
     ]
   },
