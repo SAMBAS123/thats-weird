@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30T07:52:30Z",
+  "as_of": "2026-12-30T16:02:13Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 98,
+    "hits_7d": 78,
     "latest": [
       {
         "title": "Roblox agrees to pay $75 million in Texas child safety lawsuit",
@@ -83,16 +83,16 @@
         "published": "2026-12-23T21:18:02Z"
       },
       {
-        "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
-        "outlet": "The Hill",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGtJdlRVVnpsY1R6bVN4VWQteFhjUmdBTWtpcTdwTXRDeFdaS0ZIRXowQVNJVFlVWW1Ud2hBZng0VzRha2tBX0ViMkQ4RUc4cC1vLU1zeV9yODNYNkszMjg5MEtUWnlSNzFUbnJWLWwteXJUV2lJbFRFZEhUYkFRMzFtWEsxY2p0c0loVWJ2cTJkeUY4VGUzeHR4eGg1ZTZfejlldFBiQ192VlBWQU9TVFZFZWJ4SWtIYXfSAb8BQVVfeXFMTmdfdnp1dldQLVFjMDdWRExvRHZXMnE5cDF1M05SYWxUaG9oZGw0bE9LWkg1WTAzNm5POUtNZ2NxazR2Y1ZuSWhoX0hPSmdyNW9Yeng0T2xFMGRwWm9Kdmo0RDBoZkd5MWk5b3JRUlFnZmVQMUVkVExEWHJ5dTdrSV9DbVFfM0NZUUdkMWsxWUhJZV83d2lOTU1hZE80S3R1VUVGWmFvSnNROFdfQW1NZHBJbVUzNEN3MXE5b2ljYVk?oc=5",
-        "published": "2026-12-26T18:16:00Z"
-      },
-      {
         "title": "Roblox settles Texas child safety lawsuit for $75M, agrees to new protections",
         "outlet": "FOX 7 Austin",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0U0bzJWTjhRZ0diV2RzbXNBcmVTaUt2aDZCLVhLVklrVW5SVU1ZWndSUlZmM2JxdEQ3YzB4TGFDUVNsbDhpZ0d1bF85WmhGekRPOE5YTzJ6UUJCRmktSjlKQlp0NmlDU3BRdFZjaWc4Z090YWYtcjJZU2lNdE9EMXZfNWIyQTFKZThCMlBCLWYwRjFqY2xuQlQ2TjdjRjRqM3fSAacBQVVfeXFMTXpHZF9sVHFkQ1FwN0hBSEt1WHdGTU94cGNGc19NcVpVN0lLaW0yejZXY0xJQjNjLS1NZjZxNHBLTHVyUDdpY1AtYW5GRVRvT3FPbTdfY05VMXRrckZaOHRYbzE4emRxa0dfZ0NiME9nRDhKTEhhLUxtcV8zdjVJNlFkaXFTZDYyUnFBVGw0TDVVeFlYdkNseDROcWJnSTJhMkp2RUZXaVE?oc=5",
         "published": "2026-12-24T23:16:08Z"
+      },
+      {
+        "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
+        "outlet": "The Hill",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGtJdlRVVnpsY1R6bVN4VWQteFhjUmdBTWtpcTdwTXRDeFdaS0ZIRXowQVNJVFlVWW1Ud2hBZng0VzRha2tBX0ViMkQ4RUc4cC1vLU1zeV9yODNYNkszMjg5MEtUWnlSNzFUbnJWLWwteXJUV2lJbFRFZEhUYkFRMzFtWEsxY2p0c0loVWJ2cTJkeUY4VGUzeHR4eGg1ZTZfejlldFBiQ192VlBWQU9TVFZFZWJ4SWtIYXc?oc=5",
+        "published": "2026-12-26T18:16:00Z"
       },
       {
         "title": "Texas AG announces settlements with Roblox, GM totaling $125.5M",
@@ -119,10 +119,10 @@
         "published": "2026-12-23T21:46:00Z"
       },
       {
-        "title": "Texas secures $75M Roblox settlement, wins lawsuit against TikTok over child safety",
-        "outlet": "KVUE",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORHk1YWdCdktjUm96UWgxdmtyOWF0Y19zMENwVU5KN2x1UGJnbUtrNlhqY1pmM09sQ0NuVjRmMExLdmlmbGFDcVc0amduanhpaEFIUWVsOTVEM2dfSHZYQzN0aVJIMWstUnl4QjBzTjFGNk1zTHA3WVlfZ1E5aE5rSmYwU0hkMFhfTTZxaGZBUzk0Nlc4N2tmcGYxdWxEQW82UDctYmUzeHoxV21UeDV1Q0FuVnhZUklOWnpQRnZ4V2d6ZVNhc1dBT1pobHk3cTZtN3hka2hpRzR5SXc?oc=5",
-        "published": "2026-12-25T03:52:55Z"
+        "title": "FTC, 13 states sue Roblox over child safety",
+        "outlet": "Spectrum News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FMzdGS242X2tjd0ZoeWZqZkFTT2RnSHhKNF9FQk8za1pMNVFRdm5lVlEtR01RVXBrZTRFdWxia1JYbTRsVzZfVTZfSG1SY0lKRnMyUmJmYW1OWW1fRnlXSDF4MU8yaDdZUkRkeXZzTVpxLUttdllWWTFpcDVYUQ?oc=5",
+        "published": "2026-12-28T17:33:00Z"
       }
     ]
   },
