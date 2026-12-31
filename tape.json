@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30T22:02:40Z",
+  "as_of": "2026-12-31T02:36:41Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 72,
+    "hits_7d": 68,
     "latest": [
       {
         "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
@@ -95,22 +95,16 @@
         "published": "2026-12-24T15:40:17Z"
       },
       {
-        "title": "Texas AG announces settlements with Roblox, GM totaling $125.5M",
-        "outlet": "The Texas Tribune",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2tHc2dqZjRqQmlVOEN0T2NIMFl4MDN6UkUyWHFIZUhkYWplRGtvc19PRGdMbTVhVW8zcHBxSGVOWEZyNFpmaG1Ha2RDcERPWHEzc3ZHRGotWXZKbkhGV0cxWlJTbTFQMF9sRkhjZnJSbm9vby0tZTlrcVBhZER2LVF2UXNTeUl6cEJDazJyUlZOWjZ1d1I0TURKMHQ?oc=5",
-        "published": "2026-12-23T23:37:44Z"
-      },
-      {
         "title": "Utah joins lawsuit against Roblox over child safety concerns",
         "outlet": "KPCW",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQlRqZjdwZUNiaUdxYlpjNkVSV25Rd2RLY2cxb2Q1TTdQZ08ySFpfV3JLYndQcXU1UVB6U1dvRkk2ZVZkaFU4UkZZVlc5RFM0M2lFS19adzVsR1ZMRTd5LXZuTmRqQ2lqQTM2bHZjWUk3QzRvZWdpUnNwZ0xsYkpyVFdLZkhPRjZXQ2lTaXNuZnY4WHNQcGtXNjM0Tms1T3lNRFp4LWR0bTJHY2s?oc=5",
         "published": "2026-12-28T14:30:00Z"
       },
       {
-        "title": "Texas secures $75M Roblox settlement, wins lawsuit against TikTok over child safety",
-        "outlet": "KVUE",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORHk1YWdCdktjUm96UWgxdmtyOWF0Y19zMENwVU5KN2x1UGJnbUtrNlhqY1pmM09sQ0NuVjRmMExLdmlmbGFDcVc0amduanhpaEFIUWVsOTVEM2dfSHZYQzN0aVJIMWstUnl4QjBzTjFGNk1zTHA3WVlfZ1E5aE5rSmYwU0hkMFhfTTZxaGZBUzk0Nlc4N2tmcGYxdWxEQW82UDctYmUzeHoxV21UeDV1Q0FuVnhZUklOWnpQRnZ4V2d6ZVNhc1dBT1pobHk3cTZtN3hka2hpRzR5SXc?oc=5",
-        "published": "2026-12-25T03:52:55Z"
+        "title": "FTC sues Roblox, alleging it misled parents on child safety - ABC News",
+        "outlet": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaW5SZ0Z2LTZ2SFc0OTBsZXRaQVZDTE8xcDhBTVJvUC0zMkJtV2hmcldPWHpuaXZVU0VzdVZ4UEdKTWIyR1pfUU9sQWlPZGIyZTVLY2xkYm5NSklsNk9UaHBfSWxoU1AzTEhCT0FETVQ4UW1aeW9FaFYtc19aMTM1ZGpaQjlqbVdybWdfV9IBkgFBVV95cUxOaXUzbE11NmhoWW8wWVNlVGNobGt2R3E4YTZGV2YzeDlWNmFFRkw5bkUyYkg4b2RjcTNvUGdHZVFWLS1jWEZHcjA3dzNHaWc2YUtpSDRIMnVtMUJWdEpIT1ZrUGk5bk9SWHlGY0ZmT1RsclRXUnB5MF9PY2dKOUNzcmh3OEdndUJGYWVwZ3pUYUlXUQ?oc=5",
+        "published": "2026-12-30T20:33:07Z"
       },
       {
         "title": "FTC, 13 states sue Roblox over child safety",
@@ -119,10 +113,16 @@
         "published": "2026-12-28T17:33:00Z"
       },
       {
-        "title": "Lawsuit claims predator used Roblox to target 2 Indiana boys",
-        "outlet": "WRTV",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0d5VG1VQ0pydERFQXRmenUxcThNQzRtZzZLTVMtazRCUmJLWGpEd2tmbm9rNUNTbW9WSjhyRlhqLV96WkNjZnNBRXdLdzNhQmpydm1qT3UwNGtYZlJOd3ZWY0RQNTFwTGk0dnRQSndpQ05BZGtsRlhNdURyd0hEZjEtZFMwS0I0ZlhYSUs1YjNXRXc?oc=5",
-        "published": "2026-12-23T22:41:00Z"
+        "title": "Texas secures $75M Roblox settlement, wins lawsuit against TikTok over child safety",
+        "outlet": "KVUE",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORHk1YWdCdktjUm96UWgxdmtyOWF0Y19zMENwVU5KN2x1UGJnbUtrNlhqY1pmM09sQ0NuVjRmMExLdmlmbGFDcVc0amduanhpaEFIUWVsOTVEM2dfSHZYQzN0aVJIMWstUnl4QjBzTjFGNk1zTHA3WVlfZ1E5aE5rSmYwU0hkMFhfTTZxaGZBUzk0Nlc4N2tmcGYxdWxEQW82UDctYmUzeHoxV21UeDV1Q0FuVnhZUklOWnpQRnZ4V2d6ZVNhc1dBT1pobHk3cTZtN3hka2hpRzR5SXc?oc=5",
+        "published": "2026-12-25T03:52:55Z"
+      },
+      {
+        "title": "Roblox Will Pay $75 Million To Settle Lawsuit By Texas AG Ken Paxton",
+        "outlet": "Engadget",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjJfLTluRzhLRnhxZm5nWE5kcEY0b3BYRmtuaVhNSGR2cEJWeWE4OHlUUlJiYmlwVkRPbVJXVmpHTi1TSnFfX0JWTHNoVXZLSUdkTXYyZHFoX3FXN2ZlWFhCY2FBZENkNEZBaW9NVkVFSV9EakY5TDRNWEF0T2poMjRBTDZBYUZmaXUyR0V2RW91a1pKRmNpOXpPOXFWYUg2ZWMw?oc=5",
+        "published": "2026-12-24T11:05:54Z"
       }
     ]
   },
