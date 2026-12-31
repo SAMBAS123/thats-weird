@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T02:36:41Z",
+  "as_of": "2026-12-31T10:44:51Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 68,
+    "hits_7d": 65,
     "latest": [
       {
         "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
@@ -101,12 +101,6 @@
         "published": "2026-12-28T14:30:00Z"
       },
       {
-        "title": "FTC sues Roblox, alleging it misled parents on child safety - ABC News",
-        "outlet": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaW5SZ0Z2LTZ2SFc0OTBsZXRaQVZDTE8xcDhBTVJvUC0zMkJtV2hmcldPWHpuaXZVU0VzdVZ4UEdKTWIyR1pfUU9sQWlPZGIyZTVLY2xkYm5NSklsNk9UaHBfSWxoU1AzTEhCT0FETVQ4UW1aeW9FaFYtc19aMTM1ZGpaQjlqbVdybWdfV9IBkgFBVV95cUxOaXUzbE11NmhoWW8wWVNlVGNobGt2R3E4YTZGV2YzeDlWNmFFRkw5bkUyYkg4b2RjcTNvUGdHZVFWLS1jWEZHcjA3dzNHaWc2YUtpSDRIMnVtMUJWdEpIT1ZrUGk5bk9SWHlGY0ZmT1RsclRXUnB5MF9PY2dKOUNzcmh3OEdndUJGYWVwZ3pUYUlXUQ?oc=5",
-        "published": "2026-12-30T20:33:07Z"
-      },
-      {
         "title": "FTC, 13 states sue Roblox over child safety",
         "outlet": "Spectrum News",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FMzdGS242X2tjd0ZoeWZqZkFTT2RnSHhKNF9FQk8za1pMNVFRdm5lVlEtR01RVXBrZTRFdWxia1JYbTRsVzZfVTZfSG1SY0lKRnMyUmJmYW1OWW1fRnlXSDF4MU8yaDdZUkRkeXZzTVpxLUttdllWWTFpcDVYUQ?oc=5",
@@ -123,6 +117,12 @@
         "outlet": "Engadget",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjJfLTluRzhLRnhxZm5nWE5kcEY0b3BYRmtuaVhNSGR2cEJWeWE4OHlUUlJiYmlwVkRPbVJXVmpHTi1TSnFfX0JWTHNoVXZLSUdkTXYyZHFoX3FXN2ZlWFhCY2FBZENkNEZBaW9NVkVFSV9EakY5TDRNWEF0T2poMjRBTDZBYUZmaXUyR0V2RW91a1pKRmNpOXpPOXFWYUg2ZWMw?oc=5",
         "published": "2026-12-24T11:05:54Z"
+      },
+      {
+        "title": "Pennsylvania AG joins lawsuit alleging Roblox has failed to protect kids from predators",
+        "outlet": "WPXI",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON0RtNTFXY1REQ0V0aEUyTjdSUkdBZTlnQmdwSXR0ZzNTdjc0YWY0Mkw0Y3pUa0FheHhJeGo2TlFmeXF4ZFZrNUZmZ1VnRmVPRXkyeUNoeTIzWkhkTjRlYXdHMVdJY1NHSEpqbURqTjdEOHVsdXRnRHlQd1V2eEFtVmNYWVJCNFBKS3VFaTBsZ1FCTlVzc1hsck82M1FXaEQ0aFg5aWFjOTJsNnVYWlozLVpVTXpvLXJVTEZCZlE0ZFE0VHVrRlA5NkRBSUlBTG42cFBXamln0gHqAUFVX3lxTE9ReFFsN1dHZ1cwVGxIemRidzVKbzRBdGdsdFlQMDZUMW0wbHdvNXUyWkhUblZxX1EtckxvYm5zUjNteHpyOVZlc1J4NDROZDRBR2ZlVVZLTVFQeEx0cDliYXdiMElfUXlKbkdXRDQ5dzhoQkhVNDZzVEZMQlV2LXNLQlJrakFzWko5SFV2RU5IRDN1MG4xZnluMUtucVVXcnpneGNSb1Aydm9EQTBwVG5hd04yODJ0d3lWZTlnNzNLT1pmSjJudE11Q2ZCTmx0eUFLTVhSMmthaHg1clhTMU53Ny03Mk4wR3JsUQ?oc=5",
+        "published": "2026-12-25T14:28:01Z"
       }
     ]
   },
