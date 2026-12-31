@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T10:44:51Z",
+  "as_of": "2026-12-31T18:40:29Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 65,
+    "hits_7d": 52,
     "latest": [
       {
         "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
@@ -87,12 +87,6 @@
         "outlet": "FOX 7 Austin",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0U0bzJWTjhRZ0diV2RzbXNBcmVTaUt2aDZCLVhLVklrVW5SVU1ZWndSUlZmM2JxdEQ3YzB4TGFDUVNsbDhpZ0d1bF85WmhGekRPOE5YTzJ6UUJCRmktSjlKQlp0NmlDU3BRdFZjaWc4Z090YWYtcjJZU2lNdE9EMXZfNWIyQTFKZThCMlBCLWYwRjFqY2xuQlQ2TjdjRjRqM3fSAacBQVVfeXFMTXpHZF9sVHFkQ1FwN0hBSEt1WHdGTU94cGNGc19NcVpVN0lLaW0yejZXY0xJQjNjLS1NZjZxNHBLTHVyUDdpY1AtYW5GRVRvT3FPbTdfY05VMXRrckZaOHRYbzE4emRxa0dfZ0NiME9nRDhKTEhhLUxtcV8zdjVJNlFkaXFTZDYyUnFBVGw0TDVVeFlYdkNseDROcWJnSTJhMkp2RUZXaVE?oc=5",
         "published": "2026-12-24T23:16:08Z"
-      },
-      {
-        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-        "outlet": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0FiMFZDZ1FBM1Z5dzJEYlBDQXhOd2ZibU5pQ0V2MGVfR3l4MC1BNGR3Yl9sZTRxSXZ6ZGdTcnVfMHFnTUtHUldZUktRSk9DNlVJQ2lsOVNBYjhxdDZEMjFTZXp2cVZwRXJiOE1aLXc0UUFTeXRCYUEyb1Q0T1ZQRm9DMUUxd2FFNDF3UVYyQVFvN28?oc=5",
-        "published": "2026-12-24T15:40:17Z"
       },
       {
         "title": "Utah joins lawsuit against Roblox over child safety concerns",
@@ -113,16 +107,22 @@
         "published": "2026-12-25T03:52:55Z"
       },
       {
-        "title": "Roblox Will Pay $75 Million To Settle Lawsuit By Texas AG Ken Paxton",
-        "outlet": "Engadget",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjJfLTluRzhLRnhxZm5nWE5kcEY0b3BYRmtuaVhNSGR2cEJWeWE4OHlUUlJiYmlwVkRPbVJXVmpHTi1TSnFfX0JWTHNoVXZLSUdkTXYyZHFoX3FXN2ZlWFhCY2FBZENkNEZBaW9NVkVFSV9EakY5TDRNWEF0T2poMjRBTDZBYUZmaXUyR0V2RW91a1pKRmNpOXpPOXFWYUg2ZWMw?oc=5",
-        "published": "2026-12-24T11:05:54Z"
-      },
-      {
         "title": "Pennsylvania AG joins lawsuit alleging Roblox has failed to protect kids from predators",
         "outlet": "WPXI",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON0RtNTFXY1REQ0V0aEUyTjdSUkdBZTlnQmdwSXR0ZzNTdjc0YWY0Mkw0Y3pUa0FheHhJeGo2TlFmeXF4ZFZrNUZmZ1VnRmVPRXkyeUNoeTIzWkhkTjRlYXdHMVdJY1NHSEpqbURqTjdEOHVsdXRnRHlQd1V2eEFtVmNYWVJCNFBKS3VFaTBsZ1FCTlVzc1hsck82M1FXaEQ0aFg5aWFjOTJsNnVYWlozLVpVTXpvLXJVTEZCZlE0ZFE0VHVrRlA5NkRBSUlBTG42cFBXamln0gHqAUFVX3lxTE9ReFFsN1dHZ1cwVGxIemRidzVKbzRBdGdsdFlQMDZUMW0wbHdvNXUyWkhUblZxX1EtckxvYm5zUjNteHpyOVZlc1J4NDROZDRBR2ZlVVZLTVFQeEx0cDliYXdiMElfUXlKbkdXRDQ5dzhoQkhVNDZzVEZMQlV2LXNLQlJrakFzWko5SFV2RU5IRDN1MG4xZnluMUtucVVXcnpneGNSb1Aydm9EQTBwVG5hd04yODJ0d3lWZTlnNzNLT1pmSjJudE11Q2ZCTmx0eUFLTVhSMmthaHg1clhTMU53Ny03Mk4wR3JsUQ?oc=5",
         "published": "2026-12-25T14:28:01Z"
+      },
+      {
+        "title": "Roblox Messaging Features Blamed for Child Grooming and Exploitation in New Lawsuit",
+        "outlet": "AboutLawsuits.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUtXYXJ4bzl4clhYNFdzdzBEdHdIQkZqU0h0ODB3eHlmMzlEeV8tTVhUelBCcnNIM1llVnJfVDhWSGJxMUVucXlWa19sZ2s0OWZNNko3QnllM3BnT3BmV2J6QUFrWjRjMjZJYVR5NmxINkFJNTNBeXpteVJ3NDZXTDU2c25wTm1uR3dNU2QxVk5FSDFieUxGVDJJOFVPVEZ1enpONll6Mk0wTF9WQk9yalo4Qlo?oc=5",
+        "published": "2026-12-28T15:00:00Z"
+      },
+      {
+        "title": "Roblox settles lawsuit with state of Iowa for $20M",
+        "outlet": "weareiowa.com",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPckVGVHRFaUFTR2NCbTJKUVdLMmloZ3RLN1Y1R2VoNEU3UFpmTDdVQ3QtMHZzNzRDTHBXUExYZkFfMFBuVUJRaVFRNHhMeTJGVmdsM3d3R2dncU9ObDl0QlZMRWJWRzdkSjJSVmdkb2o1OEY0bFRBZ0MwejAzSjFUa3NxcDZMUFlrMGdHNFplZE81SVhrZWFGNUFlb2kxUnhJR3VYeE9fUS14c3h4ZnNMWmxVRFUxQjBtbE5RTm5scXF1cWJpNlBCc0Uzbw?oc=5",
+        "published": "2026-12-30T23:13:00Z"
       }
     ]
   },
