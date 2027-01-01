@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T00:27:35Z",
+  "as_of": "2027-01-01T08:11:02Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 47,
+    "hits_7d": 42,
     "latest": [
       {
         "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
@@ -95,12 +95,6 @@
         "published": "2026-12-28T17:33:00Z"
       },
       {
-        "title": "Texas secures $75M Roblox settlement, wins lawsuit against TikTok over child safety",
-        "outlet": "KVUE",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORHk1YWdCdktjUm96UWgxdmtyOWF0Y19zMENwVU5KN2x1UGJnbUtrNlhqY1pmM09sQ0NuVjRmMExLdmlmbGFDcVc0amduanhpaEFIUWVsOTVEM2dfSHZYQzN0aVJIMWstUnl4QjBzTjFGNk1zTHA3WVlfZ1E5aE5rSmYwU0hkMFhfTTZxaGZBUzk0Nlc4N2tmcGYxdWxEQW82UDctYmUzeHoxV21UeDV1Q0FuVnhZUklOWnpQRnZ4V2d6ZVNhc1dBT1pobHk3cTZtN3hka2hpRzR5SXc?oc=5",
-        "published": "2026-12-25T03:52:55Z"
-      },
-      {
         "title": "Pennsylvania AG joins lawsuit alleging Roblox has failed to protect kids from predators",
         "outlet": "WPXI",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON0RtNTFXY1REQ0V0aEUyTjdSUkdBZTlnQmdwSXR0ZzNTdjc0YWY0Mkw0Y3pUa0FheHhJeGo2TlFmeXF4ZFZrNUZmZ1VnRmVPRXkyeUNoeTIzWkhkTjRlYXdHMVdJY1NHSEpqbURqTjdEOHVsdXRnRHlQd1V2eEFtVmNYWVJCNFBKS3VFaTBsZ1FCTlVzc1hsck82M1FXaEQ0aFg5aWFjOTJsNnVYWlozLVpVTXpvLXJVTEZCZlE0ZFE0VHVrRlA5NkRBSUlBTG42cFBXamln0gHqAUFVX3lxTE9ReFFsN1dHZ1cwVGxIemRidzVKbzRBdGdsdFlQMDZUMW0wbHdvNXUyWkhUblZxX1EtckxvYm5zUjNteHpyOVZlc1J4NDROZDRBR2ZlVVZLTVFQeEx0cDliYXdiMElfUXlKbkdXRDQ5dzhoQkhVNDZzVEZMQlV2LXNLQlJrakFzWko5SFV2RU5IRDN1MG4xZnluMUtucVVXcnpneGNSb1Aydm9EQTBwVG5hd04yODJ0d3lWZTlnNzNLT1pmSjJudE11Q2ZCTmx0eUFLTVhSMmthaHg1clhTMU53Ny03Mk4wR3JsUQ?oc=5",
@@ -111,6 +105,12 @@
         "outlet": "AboutLawsuits.com",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUtXYXJ4bzl4clhYNFdzdzBEdHdIQkZqU0h0ODB3eHlmMzlEeV8tTVhUelBCcnNIM1llVnJfVDhWSGJxMUVucXlWa19sZ2s0OWZNNko3QnllM3BnT3BmV2J6QUFrWjRjMjZJYVR5NmxINkFJNTNBeXpteVJ3NDZXTDU2c25wTm1uR3dNU2QxVk5FSDFieUxGVDJJOFVPVEZ1enpONll6Mk0wTF9WQk9yalo4Qlo?oc=5",
         "published": "2026-12-28T15:00:00Z"
+      },
+      {
+        "title": "Roblox $75M Texas Settlement: What Parents Should Know",
+        "outlet": "Bitdefender",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbm9EQnJBX3p5aEx4MWxFdXJDb09UQ3hYcjVzS1JBWHE1Y1NFcFllMnFmRHVpZHJ6UVlpdVd6Wl9qNFRjQUhUVndVVmJjT2dNU0htSks1bGV1NEJrbi01eGFHVzRRRE12ZjA3b2pRd2NQV1ByeHJOa0pDZkw1djJfMnhUMA?oc=5",
+        "published": "2026-12-31T10:25:25Z"
       },
       {
         "title": "Roblox settles lawsuit with state of Iowa for $20M",
