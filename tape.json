@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T18:40:29Z",
+  "as_of": "2027-01-01T00:27:35Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,19 +74,13 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 52,
+    "hits_7d": 47,
     "latest": [
       {
         "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
         "outlet": "The Hill",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGtJdlRVVnpsY1R6bVN4VWQteFhjUmdBTWtpcTdwTXRDeFdaS0ZIRXowQVNJVFlVWW1Ud2hBZng0VzRha2tBX0ViMkQ4RUc4cC1vLU1zeV9yODNYNkszMjg5MEtUWnlSNzFUbnJWLWwteXJUV2lJbFRFZEhUYkFRMzFtWEsxY2p0c0loVWJ2cTJkeUY4VGUzeHR4eGg1ZTZfejlldFBiQ192VlBWQU9TVFZFZWJ4SWtIYXfSAb8BQVVfeXFMTmdfdnp1dldQLVFjMDdWRExvRHZXMnE5cDF1M05SYWxUaG9oZGw0bE9LWkg1WTAzNm5POUtNZ2NxazR2Y1ZuSWhoX0hPSmdyNW9Yeng0T2xFMGRwWm9Kdmo0RDBoZkd5MWk5b3JRUlFnZmVQMUVkVExEWHJ5dTdrSV9DbVFfM0NZUUdkMWsxWUhJZV83d2lOTU1hZE80S3R1VUVGWmFvSnNROFdfQW1NZHBJbVUzNEN3MXE5b2ljYVk?oc=5",
         "published": "2026-12-26T18:16:00Z"
-      },
-      {
-        "title": "Roblox settles Texas child safety lawsuit for $75M, agrees to new protections",
-        "outlet": "FOX 7 Austin",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0U0bzJWTjhRZ0diV2RzbXNBcmVTaUt2aDZCLVhLVklrVW5SVU1ZWndSUlZmM2JxdEQ3YzB4TGFDUVNsbDhpZ0d1bF85WmhGekRPOE5YTzJ6UUJCRmktSjlKQlp0NmlDU3BRdFZjaWc4Z090YWYtcjJZU2lNdE9EMXZfNWIyQTFKZThCMlBCLWYwRjFqY2xuQlQ2TjdjRjRqM3fSAacBQVVfeXFMTXpHZF9sVHFkQ1FwN0hBSEt1WHdGTU94cGNGc19NcVpVN0lLaW0yejZXY0xJQjNjLS1NZjZxNHBLTHVyUDdpY1AtYW5GRVRvT3FPbTdfY05VMXRrckZaOHRYbzE4emRxa0dfZ0NiME9nRDhKTEhhLUxtcV8zdjVJNlFkaXFTZDYyUnFBVGw0TDVVeFlYdkNseDROcWJnSTJhMkp2RUZXaVE?oc=5",
-        "published": "2026-12-24T23:16:08Z"
       },
       {
         "title": "Utah joins lawsuit against Roblox over child safety concerns",
@@ -123,6 +117,12 @@
         "outlet": "weareiowa.com",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPckVGVHRFaUFTR2NCbTJKUVdLMmloZ3RLN1Y1R2VoNEU3UFpmTDdVQ3QtMHZzNzRDTHBXUExYZkFfMFBuVUJRaVFRNHhMeTJGVmdsM3d3R2dncU9ObDl0QlZMRWJWRzdkSjJSVmdkb2o1OEY0bFRBZ0MwejAzSjFUa3NxcDZMUFlrMGdHNFplZE81SVhrZWFGNUFlb2kxUnhJR3VYeE9fUS14c3h4ZnNMWmxVRFUxQjBtbE5RTm5scXF1cWJpNlBCc0Uzbw?oc=5",
         "published": "2026-12-30T23:13:00Z"
+      },
+      {
+        "title": "Roblox Pays $75 Million To Settle 'Pixel Predator' Lawsuit As The Backlash Over Child Safety Intensifies",
+        "outlet": "Kotaku",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHBvMFJlTVNITDhOV2s1ZDVoNl9DQzUya1kxenZwR05JQ1dZZHJYbjlxOUs0UlNaejY1RFBGT1Bzc2FQX0p5U1Nycnk5YXktWGhTM0NVWVBMXzRGa0lMalcyTVdIZXdrdG5fc21VTmVwMWs5QTl5UXEzRXZOSlM4QUdQVDFDc2ZqVXlkcFVlblA0Qlctd01yR0ozT1RjZXh4dFd4d1ZMLThybXhsZThxVm5YR1ViUFRLdVZ4NDBONkxEMlZpWXNQaHhXdw?oc=5",
+        "published": "2026-12-26T16:01:32Z"
       }
     ]
   },
