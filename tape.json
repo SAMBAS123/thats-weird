@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-02T03:25:23Z",
+  "as_of": "2027-01-02T11:24:59Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 50,
+    "hits_7d": 51,
     "latest": [
       {
         "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
@@ -101,6 +101,12 @@
         "published": "2026-12-28T15:00:00Z"
       },
       {
+        "title": "Roblox Pays $75 Million To Settle 'Pixel Predator' Lawsuit As The Backlash Over Child Safety Intensifies",
+        "outlet": "Kotaku",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHBvMFJlTVNITDhOV2s1ZDVoNl9DQzUya1kxenZwR05JQ1dZZHJYbjlxOUs0UlNaejY1RFBGT1Bzc2FQX0p5U1Nycnk5YXktWGhTM0NVWVBMXzRGa0lMalcyTVdIZXdrdG5fc21VTmVwMWs5QTl5UXEzRXZOSlM4QUdQVDFDc2ZqVXlkcFVlblA0Qlctd01yR0ozT1RjZXh4dFd4d1ZMLThybXhsZThxVm5YR1ViUFRLdVZ4NDBONkxEMlZpWXNQaHhXdw?oc=5",
+        "published": "2026-12-26T16:01:32Z"
+      },
+      {
         "title": "Roblox settles lawsuit with state of Iowa for $20M",
         "outlet": "weareiowa.com",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPckVGVHRFaUFTR2NCbTJKUVdLMmloZ3RLN1Y1R2VoNEU3UFpmTDdVQ3QtMHZzNzRDTHBXUExYZkFfMFBuVUJRaVFRNHhMeTJGVmdsM3d3R2dncU9ObDl0QlZMRWJWRzdkSjJSVmdkb2o1OEY0bFRBZ0MwejAzSjFUa3NxcDZMUFlrMGdHNFplZE81SVhrZWFGNUFlb2kxUnhJR3VYeE9fUS14c3h4ZnNMWmxVRFUxQjBtbE5RTm5scXF1cWJpNlBCc0Uzbw?oc=5",
@@ -113,16 +119,10 @@
         "published": "2026-12-31T10:25:25Z"
       },
       {
-        "title": "Roblox Pays $75 Million To Settle 'Pixel Predator' Lawsuit As The Backlash Over Child Safety Intensifies",
-        "outlet": "Kotaku",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHBvMFJlTVNITDhOV2s1ZDVoNl9DQzUya1kxenZwR05JQ1dZZHJYbjlxOUs0UlNaejY1RFBGT1Bzc2FQX0p5U1Nycnk5YXktWGhTM0NVWVBMXzRGa0lMalcyTVdIZXdrdG5fc21VTmVwMWs5QTl5UXEzRXZOSlM4QUdQVDFDc2ZqVXlkcFVlblA0Qlctd01yR0ozT1RjZXh4dFd4d1ZMLThybXhsZThxVm5YR1ViUFRLdVZ4NDBONkxEMlZpWXNQaHhXdw?oc=5",
-        "published": "2026-12-26T16:01:32Z"
-      },
-      {
-        "title": "Texas’ $75M Roblox settlement comes amid a federal case naming CEO",
-        "outlet": "Austin American-Statesman",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckFoQVBjTlFfOTdnbkEzS21GM2ktbUdIa09WdjljQ1F4MGRJRlVTbm1FWGFycXhJV1NWQ0hMY0Ywcm1Sbk5kU3JQdl9aaFZFRDNNVmdHREhwRTJnRXQ2aXc0d0Q1N3RpSC00OXJuNl9xZm1oU0ZtWGh0UTV5MFpGd2VsdmJTR0JqcUJVcEd5UGxqN0FjdTlwU2h1Rjc?oc=5",
-        "published": "2026-12-29T12:01:12Z"
+        "title": "FTC, Utah, Pennsylvania file child safety lawsuit against Roblox",
+        "outlet": "WATE 6 On Your Side",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2JUXzJ0Wk9Rbi1mU2ZpLW96bE1HekxZWi1hcl9XcTNTaUpFRHJBMElkMl9PZG16TEkwMmdwT3k5UjZNaUk2NlVBdG1IQlpCelVFWjhQOTVkekpfNllYbVIxc19jYjF6cnZ4Z2ZHWThYOHkyTlUtNmZaaWQ0WXNsMHlKSkZkdWxidmxwcjBCOVgxa1RFWnk5NkRmTFZYMjDSAaQBQVVfeXFMT3ZVNTl2aFdCcElNTFIwXzBqYkJSVHNtaXRfUVJxbGNEZW85RmhJckxNRUlvVTc3bElBeERuc05UVk1lUWdqWjZHclREX1NKRzdGZFBxMEdhQUw2aGpOZkc3bGVrdzYtcVh3SVdfRmk4SHBZWmM2akpOekFoc1hjb09tZG5GaGFiX3dGd3RNdHg2TDRCUWNYNm5McEoxejA3S3FTeDk?oc=5",
+        "published": "2026-12-31T04:12:52Z"
       }
     ]
   },
