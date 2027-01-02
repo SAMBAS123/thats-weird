@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T22:42:29Z",
+  "as_of": "2027-01-02T03:25:23Z",
   "token": {
     "symbol": "OOF",
     "mint": "8W3uULPKMWvrJYmf2viFE75T6i15H59r6uzs9X4upump",
@@ -74,7 +74,7 @@
   "news": {
     "query": "Roblox (lawsuit OR grooming OR eSafety OR NCMEC OR Senate) when:7d",
     "source": "Google News RSS",
-    "hits_7d": 48,
+    "hits_7d": 50,
     "latest": [
       {
         "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
@@ -87,12 +87,6 @@
         "outlet": "KPCW",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQlRqZjdwZUNiaUdxYlpjNkVSV25Rd2RLY2cxb2Q1TTdQZ08ySFpfV3JLYndQcXU1UVB6U1dvRkk2ZVZkaFU4UkZZVlc5RFM0M2lFS19adzVsR1ZMRTd5LXZuTmRqQ2lqQTM2bHZjWUk3QzRvZWdpUnNwZ0xsYkpyVFdLZkhPRjZXQ2lTaXNuZnY4WHNQcGtXNjM0Tms1T3lNRFp4LWR0bTJHY2s?oc=5",
         "published": "2026-12-28T14:30:00Z"
-      },
-      {
-        "title": "FTC sues Roblox, alleging it misled parents on child safety - ABC News",
-        "outlet": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaW5SZ0Z2LTZ2SFc0OTBsZXRaQVZDTE8xcDhBTVJvUC0zMkJtV2hmcldPWHpuaXZVU0VzdVZ4UEdKTWIyR1pfUU9sQWlPZGIyZTVLY2xkYm5NSklsNk9UaHBfSWxoU1AzTEhCT0FETVQ4UW1aeW9FaFYtc19aMTM1ZGpaQjlqbVdybWdfV9IBkgFBVV95cUxOaXUzbE11NmhoWW8wWVNlVGNobGt2R3E4YTZGV2YzeDlWNmFFRkw5bkUyYkg4b2RjcTNvUGdHZVFWLS1jWEZHcjA3dzNHaWc2YUtpSDRIMnVtMUJWdEpIT1ZrUGk5bk9SWHlGY0ZmT1RsclRXUnB5MF9PY2dKOUNzcmh3OEdndUJGYWVwZ3pUYUlXUQ?oc=5",
-        "published": "2026-12-31T19:55:15Z"
       },
       {
         "title": "FTC, 13 states sue Roblox over child safety",
@@ -123,6 +117,12 @@
         "outlet": "Kotaku",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHBvMFJlTVNITDhOV2s1ZDVoNl9DQzUya1kxenZwR05JQ1dZZHJYbjlxOUs0UlNaejY1RFBGT1Bzc2FQX0p5U1Nycnk5YXktWGhTM0NVWVBMXzRGa0lMalcyTVdIZXdrdG5fc21VTmVwMWs5QTl5UXEzRXZOSlM4QUdQVDFDc2ZqVXlkcFVlblA0Qlctd01yR0ozT1RjZXh4dFd4d1ZMLThybXhsZThxVm5YR1ViUFRLdVZ4NDBONkxEMlZpWXNQaHhXdw?oc=5",
         "published": "2026-12-26T16:01:32Z"
+      },
+      {
+        "title": "Texas’ $75M Roblox settlement comes amid a federal case naming CEO",
+        "outlet": "Austin American-Statesman",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckFoQVBjTlFfOTdnbkEzS21GM2ktbUdIa09WdjljQ1F4MGRJRlVTbm1FWGFycXhJV1NWQ0hMY0Ywcm1Sbk5kU3JQdl9aaFZFRDNNVmdHREhwRTJnRXQ2aXc0d0Q1N3RpSC00OXJuNl9xZm1oU0ZtWGh0UTV5MFpGd2VsdmJTR0JqcUJVcEd5UGxqN0FjdTlwU2h1Rjc?oc=5",
+        "published": "2026-12-29T12:01:12Z"
       }
     ]
   },
